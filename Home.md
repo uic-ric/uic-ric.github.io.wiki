@@ -1,17 +1,17 @@
 # Table of contents
 
-# Data analysis
+## Data analysis
 
-* Pipelines
-* Downstream analysis
+* [[Pipelines]]
+* [[Downstream analysis]]
 
-# Other protocols
+## Other protocols
 
-* iLab
-* SRA submissions
-* GEO submissions
-* Video Editing
+* [[iLab]]
+* [[SRA submissions]]
+* [[GEO submissions]]
+* [[Video Editing]]
 
-# Miscellaneous
+## Miscellaneous
 
-* Unix tips and tricks
+* [[Unix tips and tricks]]
