@@ -1,10 +1,10 @@
 # Understanding your results
 
-Most projects will include information in several places that describe where the outputs are. These include '''project reports''', '''file descriptions''', and '''release summaries'''.
+Most projects will include information in several places that describe where the outputs are. These include **project reports**, **file descriptions**, and **release summaries**.
 
 ## Project Reports
 
-Project reports are typically named '''report.html''' or '''index.html'''. These can be opened within your browser and provide details on both the data processing steps used in the analysis, and the data qualities and output files.
+Project reports are typically named **report.html** or **index.html**. These can be opened within your browser and provide details on both the data processing steps used in the analysis, and the data qualities and output files.
 
 <div style="margin-left:50px">
 [[File:Report-top.png|800px|Top of example report]]
@@ -28,7 +28,7 @@ Click the link in the "Release" column to get a listing of all files that were r
 
 # Example results
 
-The following are example results from different pipelines and analyses run by the RIC. In each example, please look for '''report.html''' files for quantification reports. 
+The following are example results from different pipelines and analyses run by the RIC. In each example, please look for **report.html** files for quantification reports. 
 
 * [RNA-seq](http://public-data.cri.uic.edu/examples/rnaseq/release.html)
 * [Amplicon metagenomics with DADA2](http://public-data.cri.uic.edu/examples/amplicon_dada2/release.html)
