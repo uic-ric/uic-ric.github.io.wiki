@@ -7,7 +7,7 @@ Most projects will include information in several places that describe where the
 Project reports are typically named **report.html** or **index.html**. These can be opened within your browser and provide details on both the data processing steps used in the analysis, and the data qualities and output files.
 
 <div style="margin-left:50px">
-[[File:Report-top.png|800px|Top of example report]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Report-top.png|width=800px|Top of example report]]
 </div>
 
 ## File descriptions
@@ -15,7 +15,7 @@ Project reports are typically named **report.html** or **index.html**. These can
 File descriptions are included under the "Description" tab in the Data Portal. Please reference this text for more information on the format and data included in each file.
 
 <div style="margin-left:50px">
-[[File:File descriptions.png|800px|File descriptions]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/File_descriptions.png|width=800px|File descriptions]]
 </div>
 
 ## Release summaries
@@ -23,7 +23,7 @@ File descriptions are included under the "Description" tab in the Data Portal. P
 Click the link in the "Release" column to get a listing of all files that were released in this batch of results. This page will also include an overall summary at the top, as well as descriptions of each file in the release.
 
 <div style="margin-left:50px">
-[[File:Release summary.png|800px|Release summary]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Release_summary.png|width=800px|Release summary]]
 </div>
 
 # Example results
