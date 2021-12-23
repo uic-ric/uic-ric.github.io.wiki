@@ -7,7 +7,6 @@
 <div style="margin-left:50px">
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_login.png|width=300px|BaseSpace login dialog]]
 </div>
-[[#top|Back to the Top]]
 
 = Accepting data shares =
 
@@ -16,7 +15,6 @@
 <div style="margin-left:50px">
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_dashboard.png|700px]]
 </div>
-[[#top|Back to the Top]]
 
 = Accessing projects =
 
@@ -28,7 +26,6 @@
 <div style="margin-left:50px">
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_project_listing.png|900px]]
 </div>
-[[#top|Back to the Top]]
 
 = Downloading an entire project = 
 
@@ -45,5 +42,3 @@
 <div style="margin-left:50px">
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_downloader.png|500px]]
 </div>
-
-[[#top|Back to the Top]]
