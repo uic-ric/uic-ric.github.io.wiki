@@ -3,8 +3,9 @@
 # If this is the first time you are using Basespace, setup an account by clicking the "Don't have an account" link.  
 ## Make sure that email account you use for your BaseSpace account matches the email address to which you received the BaseSpace share invite. 
 # If you have an existing account, login using your email address and BaseSpace password.
+
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/basespace_login.png|300px|BaseSpace login dialog]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_login.png|width=300px|BaseSpace login dialog]]
 </div>
 [[#top|Back to the Top]]
 
