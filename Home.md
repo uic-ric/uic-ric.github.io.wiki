@@ -1,17 +1,35 @@
-# Table of contents
+= General Self-Help =
 
-## Data analysis
+[[Guide on reading and interpreting results]]
 
-* [[Pipelines]]
-* [[Downstream analysis]]
+[[Providing sample information]]
 
-## Other protocols
+'''Retrieving data/results'''
 
-* [[iLab]]
-* [[SRA submissions]]
-* [[GEO submissions]]
-* [[Video Editing]]
+[[Using the RRC Data Portal]]
 
-## Miscellaneous
+[[Using the RRC Data Portal#Downloading data|Downloading Data from RRC Data Portal]]
 
-* [[Unix tips and tricks]]
+[[Downloading data from BaseSpace]]
+
+'''Other help pages'''
+
+[[Generating a SSH Key Pair]]
+
+[[Tutorials]]
+
+= Study Design Recommendations =
+
+[[Sequencing Depth]]
+
+[[Biological replication]]
+
+= Help for Specific Project Types =
+
+[[Amplicon sequencing]]
+
+[[Differential analysis]]
+
+= Workshop =
+
+[[ Summer 2021 ]]
