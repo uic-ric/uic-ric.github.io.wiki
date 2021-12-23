@@ -1,0 +1,152 @@
+For many of the analysis services that the RRC cores provide, e.g. Research Informatics Core (RIC) and Genome Research Core (GRC), accurate sample information is required from the researcher in order to determine proper grouping of sample for various analyses.  In order to reduce the burden of work on RRC analysts and subsequent cost to the researcher, we would ask that you use the following guidelines when preparing your sample information.
+
+== Basic Guidelines ==
+
+<ol>
+<li>Sample information should be provided via an Excel spreadsheet, comma separated values (CSV), or tab separated values file.  Excel is the preferred format.</li>
+<li>All spreadsheets should have clear headers on the first row.</li>
+<li>First column of any sample information spreadsheet should be the sample ID provided when it was submitted for sequencing or any other data acquisition service.  If you are unclear about the ID of the samples, please contact the core to which you submitted your samples or the Research Informatics Core for a sample list for your project.</li>
+<li>Sample IDs and group or factor names should '''start with an alphabetic character''' (''A''-''Z'', ''a''-''z'') and consist of '''alphanumeric characters''' (''A''-''Z'', ''a''-''z'', ''0''-''9'') '''and underscores''' (_) '''only'''. Please avoid using spaces or special characters. If more information is needed to describe the differences between conditions, you can include additional columns as notes with this information.</li>
+<li>Do '''NOT''' merge or span cells in the spreadsheet.</li>
+<li>Do '''NOT''' use colors or special formatting, e.g. italics or bold characters, to indicate experimental groups.
+For most analyses, we will be converting the spreadsheet to a plain text format that will be used by our analysis tools.  In that case, ''all formatting will be lost during conversion''.
+</li>
+<li>If you are providing samples from multiple technologies (e.g., RNA-seq and ATAC-seq, or whole transcript RNA-seq and 3' RNA-seq), please indicate these differences in additional columns in the spreadsheet.</li>
+<li>Use consistent values, ''including letter case'', when designating a level/group for a factor.  
+<ul>
+<li>For example, if providing gender information use M/F or Male/Female, such as the following example:
+{| class="wikitable"
+!SampleID
+!Gender
+|-
+|GC_001
+|M
+|-
+|GC_002
+|F
+|-
+|GC_003
+|M
+|}
+</li>
+<li>Please do NOT mix values, such as this example:
+{| class="wikitable"
+!SampleID
+!Gender
+|-
+|GC_001
+|M
+|-
+|GC_002
+|F
+|-
+|GC_003
+|Male
+|}
+</li></ul></li>
+<li>If providing numerical values do '''NOT''' include non-numerical characters.  For example, provide <code>100</code> and '''NOT''' <code>~100</code> or <code>100 mg</code>.
+<ul>
+<li>Units, if applicable, should be indicated in column headers.
+<li>If you need to indicate number ranges, code your ranges, e.g., ''high'', ''medium'', ''low'', and include a second tab in your Excel file with data definitions, e.g., ''high = 10-20 mg''.
+</ul></li>
+<li>Do '''NOT''' combine factors.  If a combined comparison is needed, it is easier to combine separate factors than split existing factors.
+<ul>
+<li>For example, provide information like this:
+{| class="wikitable"
+!SampleID
+!Gender
+!Treatment
+|-
+|GC_001
+|Male
+|Control
+|-
+|GC_002
+|Female
+|Control
+|-
+|GC_003
+|Male
+|Drug
+|-
+|GC_004
+|Female
+|Drug
+|}
+<li>Instead of this:
+{| class="wikitable"
+!SampleID
+!Group
+|-
+|GC_001
+|Male-Control
+|-
+|GC_002
+|Female-Control
+|-
+|GC_003
+|Male-Drug
+|-
+|GC_004
+|Female-Drug
+|}</li></ul></li>
+<li>If subsets of the data should be analyzed separately, if possible please provide a factor indicating the subset rather than separate spreadsheets.  For example:
+{| class="wikitable"
+!SampleID
+!Set
+!Treatment
+|-
+|GC_001
+|1
+|Control
+|-
+|GC_002
+|1
+|Drug
+|-
+|GC_003
+|2
+|Control
+|-
+|GC_004
+|2
+|Drug
+|}
+</li>
+</ol>
+
+= Providing Genomic Information =
+
+Please use the following guidelines when providing genomic coordinates.
+
+# Include separate columns for chromosome, start, and end positions. 
+# Include strand, if appropriate
+# Include important identifiers, such as gene or locus name, in additional columns
+# If you have a nucleotide sequence include this as well in a separate column. 
+# '''Please clearly indicate the genome build or accession number for the coordinates''', e.g. mm10, hg19 (genome builds), or NC_000913.3 (NCBI accession number).
+
+{| class="wikitable"
+!Chromosome (mm10)
+!Start
+!End
+!Strand
+!Gene
+|-
+|chr1
+|1000101
+|1000150
+| +
+|ABCD
+|-
+|chr2
+|2001010
+|2002001
+| +
+|EGFH
+|-
+|chr3
+|5010430
+|5010600
+| -
+|IJKL
+|}
