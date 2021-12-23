@@ -30,12 +30,8 @@ Click the link in the "Release" column to get a listing of all files that were r
 
 The following are example results from different pipelines and analyses run by the RIC. In each example, please look for '''report.html''' files for quantification reports. 
 
-[http://public-data.cri.uic.edu/examples/rnaseq/release.html RNA-seq]
-
-[http://public-data.cri.uic.edu/examples/amplicon_dada2/release.html Amplicon metagenomics with DADA2]
-
-[http://public-data.cri.uic.edu/examples/amplicon_subotu/release.html Amplicon metagenomics with Sub-OTU]
-
-[http://public-data.cri.uic.edu/examples/sms/release.html Shotgun metagenomic read-based annotation]
-
-[http://public-data.cri.uic.edu/examples/metagenomic_assembly/release.html Shotgun metagenomic assembly]
+* [RNA-seq](http://public-data.cri.uic.edu/examples/rnaseq/release.html)
+* [Amplicon metagenomics with DADA2](http://public-data.cri.uic.edu/examples/amplicon_dada2/release.html)
+* Shotgun metagenomics
+  * [Read based annotation](http://public-data.cri.uic.edu/examples/sms/release.html)
+  * [Assembly](http://public-data.cri.uic.edu/examples/metagenomic_assembly/release.html)
