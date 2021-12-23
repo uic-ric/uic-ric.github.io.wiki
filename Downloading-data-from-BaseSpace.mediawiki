@@ -1,0 +1,48 @@
+= Login to BaseSpace = 
+# Open a web browser to https://basespace.illumina.com/
+# If this is the first time you are using Basespace, setup an account by clicking the "Don't have an account" link.  
+## Make sure that email account you use for your BaseSpace account matches the email address to which you received the BaseSpace share invite. 
+# If you have an existing account, login using your email address and BaseSpace password.
+<div style="margin-left:50px">
+[[File:basespace_login.png|300px|BaseSpace login dialog]]
+</div>
+[[#top|Back to the Top]]
+
+= Accepting data shares =
+
+# Once logged in, click on the '''Dashboard''' tab (red arrow)
+# If we have transferred data to you, there will be a share/transfer request (orange arrow). Click '''Accept'''.
+<div style="margin-left:50px">
+[[File:Basespace_dashboard.png|700px]]
+</div>
+[[#top|Back to the Top]]
+
+= Accessing projects =
+
+# Once you’ve accepted the share, you can now access the data under the ''Project'' tab. (Red arrow).
+# Each row is a different project.
+## The overview shows how much data in each project and the owner of the project (yellow arrow). 
+## If you are the owner, you can share data to anyone else with a BaseSpace account. (green arrow).
+# If you click on one of the projects, you’ll be taken to a more detailed page (purple arrow).
+<div style="margin-left:50px">
+[[File:Basespace_project_listing.png|900px]]
+</div>
+[[#top|Back to the Top]]
+
+= Downloading an entire project = 
+
+# When viewing the project, click on the '''Download Project''' icon on the right side of the page (red arrow).
+<div style="margin-left:50px">
+[[File:Basespace_project_download.png|700px]]
+</div>
+# If this is the first time you are downloading data from BaseSpace click on the ''Install the BaseSpace Sequence Hub Downloader'' in the '''Download Project''' dialog. 
+<div style="margin-left:50px">
+[[File:Basespace_project_download_popup.png|300px]]
+</div>
+# If this is NOT the first time you are downloading data from BaseSpace OR after the ''BaseSpace Sequence Hub Downloader'' is installed, click on the '''Download''' button to start the download.
+# Once the ''BaseSpace Downloader'' has started, select the '''Directory''' on you computer that will be used for the download and click '''START DOWNLOAD'''
+<div style="margin-left:50px">
+[[File:Basespace_downloader.png|500px]]
+</div>
+
+[[#top|Back to the Top]]
