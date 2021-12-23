@@ -1,10 +1,10 @@
-= General Self-Help =
+# General Self-Help
 
 [[Guide on reading and interpreting results]]
 
 [[Providing sample information]]
 
-'''Retrieving data/results'''
+## Retrieving data/results
 
 [[Using the RRC Data Portal]]
 
@@ -12,24 +12,24 @@
 
 [[Downloading data from BaseSpace]]
 
-'''Other help pages'''
+## Other help pages
 
 [[Generating a SSH Key Pair]]
 
 [[Tutorials]]
 
-= Study Design Recommendations =
+# Study Design Recommendations
 
 [[Sequencing Depth]]
 
 [[Biological replication]]
 
-= Help for Specific Project Types =
+# Help for Specific Project Types
 
 [[Amplicon sequencing]]
 
 [[Differential analysis]]
 
-= Workshop =
+# Workshop
 
 [[ Summer 2021 ]]
