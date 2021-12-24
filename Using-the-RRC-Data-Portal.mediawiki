@@ -10,7 +10,7 @@ Log in to the Data Portal at [https://data.rrc.uic.edu data.rrc.uic.edu]
 
 Once you login to the data portal you should see a view of recent projects and recent releases for your projects.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/data_portal00.png|700px|Data portal main page]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal00.png|700px|Data portal main page]]
 
 To access one of your projects, click on the project in the '''Recent Projects''' table ''OR'' click on the '''Projects'''  menu item below the RRC Data Portal header.
 
@@ -25,7 +25,7 @@ To access one of your projects, click on the project in the '''Recent Projects''
 
 More: [[Guide on reading and interpreting results]]
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/data_portal01.png|700px|Data portal project view]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal01.png|700px|Data portal project view]]
 
 = Sharing data =
 
@@ -39,7 +39,7 @@ Certain users may be designated as ''Owners'' of a project, which allows them to
 *** If the user is a non-UIC user, be sure to use an email that is tied to an existing Basespace account.
 ** ''To facilitate easy data sharing, this type of collaborative sharing can be done without involvement of RRC staff.''
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/data_portal02.png|700px|Project membership view]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal02.png|700px|Project membership view]]
 
 = Downloading data =
 
