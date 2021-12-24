@@ -1,0 +1,38 @@
+=Tutorial Videos=
+
+Creating an ssh key:
+
+* Detailed instructions: [[Generating a SSH Key Pair]]
+* [https://youtu.be/tu5SkmaEuxU Mac or Linux (using the terminal)]
+* [https://youtu.be/6ax3vleEsOE Windows (using Putty)]
+* [https://youtu.be/pqUeMmnJuO4 Loading ssh key in Putty (Windows)]
+
+Transferring data to or from a remote server:
+
+* [https://youtu.be/NlxVR_mNkss Using CyberDuck on a Mac]
+* [https://youtu.be/pz8PGL6wPCc Using WinSCP on Windows]
+* [https://youtu.be/5edp3yVOcaA Using SCP in the terminal (Mac or Linux)]
+
+R:
+
+* [https://youtu.be/x_KepncZ1sk Setting up a new project in R Studio]
+
+=Software links=
+
+[https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html Putty (ssh client for Windows)]
+
+[https://winscp.net/eng/index.php WinSCP (SFTP client for Windows)]
+
+[https://cyberduck.io/ CyberDuck (SFTP client for Mac)]
+
+Installing R:
+
+* [https://cran.rstudio.com/bin/windows/base/ Windows]
+* [https://cran.rstudio.com/bin/macosx/ Mac]
+
+[https://www.rstudio.com/products/rstudio/download/#download Installing R Studio]
+
+Installing R Tools (compilation tools for certain R packages):
+
+* [https://cran.rstudio.com/bin/windows/Rtools/ Windows]
+* [https://mac.r-project.org/tools/ Mac]
