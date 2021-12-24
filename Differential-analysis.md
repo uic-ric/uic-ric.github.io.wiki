@@ -37,16 +37,22 @@ The differential expression statistics may have the following details, depending
 * Pair-wise comparisons between samples. You will see four columns per comparison, all starting with the set of the groups being compared, e.g., Disease/Control.  The four columns are as follows.
   * _log2FC_ – the log2 fold change comparing the named groups.  A positive value would indicate that the feature (gene) was higher in the group before the slash (/) and a negative value would indicate the reverse.  The following reference points can be used when interpreting log2 fold changes.
 
-|         |       |      |        |       |         |         |        |
-|--------------------|-----------------|-----------------|-----------------|---------------|-----------------|-----------------|-----------------|
-| **log2FC**         | -3              | -2              | -1              | 0             | +1              | +2              | +3              |
-| **Interpretation** | 8 fold decrease | 4 fold decrease | 2 fold decrease | no difference | 2 fold increase | 4 fold increase | 8 fold increase |
+<table>
+<tr><th>log2FC</th><td>-3</td><td>-2</td><td>-1</td><td>0</td><td>+1</td><td>+2</td><td>+3</td></tr>
+<tr></tr>
+<tr><th>Interpretation</th><td>8 fold decrease</td><td>4 fold decrease</td><td>2 fold decrease</td><td>no difference</td>
+    <td>2 fold increase</td>
+    <td>4 fold increase</td>
+    <td>8 fold increase</td>
+  </tr>
+</table>
 
+*
   * _logCPM_ – The log2 of the average counts per million (CPM) across all the samples. 
   * _PValue_ – the nominal p value of the statistical test
   * _QValue_ – the FDR corrected p value.
 
-When looking at the results, you can sort by _PValue_.  However, you should **_always**_ use the FDR corrected p value (_QValue_) to determine significance, e.g. _QValue_ &le; 0.05.
+When looking at the results, you can sort by _PValue_.  However, you should _**always**_ use the FDR corrected p value (_QValue_) to determine significance, e.g. _QValue_ &le; 0.05.
 
 Thresholds on logFC values may also be used, but you should ALWAYS consider the QValue. Filtering solely on logFC will generally yield a large number of very low-expressed features with large apparent fold-changes but no statistical significance. This occurs when comparing very small counts: a change of 1 count to 10 counts _looks_ like a 10-fold difference, but is very unlikely to be meaningful.
 
