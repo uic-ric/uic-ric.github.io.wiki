@@ -1,3 +1,4 @@
+__NOTOC__
 == Overview ==
 Biological replicate samples are ''essential'' for any statistically valid study. Any measurement inherently involves some variation, or error, in the measured values, which can come from both technical sources, such as the way the sample is prepared and biochemical reactions run during sample processing, and from biological sources, from inherent variation between cells and organisms. In most cases, the magnitude of biological variation is much bigger than that of technical variation.
 
