@@ -1,6 +1,8 @@
 = Introduction =
 
-SSH/SFTP servers can utilize private/public key pairs for authentication.  With each key pair the private key should stored in a safe location and protected by a passphrase, if possible.  The public key, on the other hand, is safe to distribute and share with other individuals.
+SSH/SFTP servers can utilize private/public key pairs for authentication.  With each key pair the private key should stored in a safe location and protected by a passphrase, if possible.  The public key, on the other hand, is safe to distribute and share with other individuals.  You can use our [https://uic-ric.github.io/workshop/ssh-key-check.html SSH Key Check] page to check the format of your SSH public key and generate the MD5 and SHA256 fingerprints that can be used to quickly identify public keys.
+
+
 
 = macOS or Linux =
 
