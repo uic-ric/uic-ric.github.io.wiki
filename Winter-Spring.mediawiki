@@ -118,18 +118,11 @@ If you have not already done so, install BiocManager for Bioconductor tools:
       install.packages("BiocManager")
 
 ==== Bioconductor packages ==== 
-Install ComplexHeatmap and monocle from Bioconductor:
- BiocManager::install("edgeR", update=F)
- BiocManager::install("ComplexHeatmap", update=F)
- BiocManager::install("biomaRt", update=F)
-  
+Install edgeR, ComplexHeatmap and biomaRt from Bioconductor:
+
 ==== Check installations ====
 Try to load each package to confirm that the installation was successful:
 
-  library(edgeR)
-  library(ComplexHeatmap)
-  library(biomaRt)
- 
 
 == '''Single Cell RNA-seq''' ==
 
