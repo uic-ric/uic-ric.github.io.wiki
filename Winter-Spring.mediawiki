@@ -145,7 +145,7 @@ Seurat requires the multtest package from Bioconductor, but it is installed from
  BiocManager::install('multtest', update=F) 
  install.packages('Seurat')
 
-==== Other CRAN packages ==== 
+==== CRAN packages ==== 
 Install Matrix, dplyr, and fossil from CRAN:
  install.packages('Matrix')
  install.packages('dplyr')
@@ -178,7 +178,7 @@ If you have not already done so, install BiocManager for Bioconductor tools:
      install.packages("BiocManager")
 
 
-==== Other CRAN packages ==== 
+==== CRAN packages ==== 
  Install ggplot2, circlize and reshape2 from CRAN:
  install.packages('ggplot2')
  install.packages('circlize')
@@ -189,7 +189,6 @@ If you have not already done so, install BiocManager for Bioconductor tools:
 Install ComplexHeatmapfrom Bioconductor:
   BiocManager::install("ComplexHeatmap", update=F)
 
-  
 ==== Check installations ====
 Try to load each package to confirm that the installation was successful:
   library(ggplot2)
@@ -198,8 +197,30 @@ Try to load each package to confirm that the installation was successful:
   library(ComplexHeatmap)
 
 
-TODO:GenePattern registration
+== GenePattern registration ==
 
+# Open a web browser and navigate to https://cloud.genepattern.org/gp/pages/registerUser.jsf
+# Fill out the registration form
+#* Enter a username that you will use to login
+#* Create a password for your account
+#* Fill in your email address
+#* You can unselect Add me to the GenePattern users mailing list to opt-out of the email list.
+#* Click “I’m not a robot”
+# Click Create My Account
+
+TODO: ADD JPEG 
+
+The GenePattern will then create your account and will open the GenePattern web application. There is not additional steps you need to take and you can close your web browser.
+
+== MSigDB registration ==
+
+# Open a web browser and navigate to https://www.gsea-msigdb.org/gsea/register.jsp
+# Fill out the registration form
+#* Fill in your email address
+#* Enter your organization, e.g. “University of Illinois at Chicago” or “University of Chicago”
+# Click Register
+
+TODO: ADD JPEG
 
 = Helpful Resources =
 
