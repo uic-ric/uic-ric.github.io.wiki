@@ -208,7 +208,7 @@ Try to load each package to confirm that the installation was successful:
 #* Click “I’m not a robot”
 # Click Create My Account
 
-TODO: ADD JPEG 
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/GenePattern_Registration.png|width=500px]] 
 
 The GenePattern will then create your account and will open the GenePattern web application. There is not additional steps you need to take and you can close your web browser.
 
@@ -220,7 +220,8 @@ The GenePattern will then create your account and will open the GenePattern web 
 #* Enter your organization, e.g. “University of Illinois at Chicago” or “University of Chicago”
 # Click Register
 
-TODO: ADD JPEG
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/MSigDB_Registration.png|width=500px]] 
+
 
 = Helpful Resources =
 
