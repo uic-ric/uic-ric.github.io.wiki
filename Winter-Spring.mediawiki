@@ -57,7 +57,7 @@ If you have access to an external display, we recommend that you setup your lapt
 
 = Things to install prior to the workshop =
 
-== '''Introduction to R''' ==
+== Introduction to R ==
 
 ==== Install R on your laptop ====
 The following are links to installation instructions for R.  We will be using v4 for the workshop. Please use the link that corresponds to the operating system on your laptop.
@@ -82,7 +82,7 @@ This installs the XQuartz terminal for Mac, which is a necessary external depend
 
 https://www.xquartz.org
 
-== '''Advanced Topics in R''' ==
+== Advanced Topics in R ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R" 
 
@@ -104,7 +104,7 @@ Try to load each package to confirm that the installation was successful:
   library(xlsx)
 
 
-== '''Advanced Statistics in edgeR''' ==
+== Advanced Statistics in edgeR ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R" 
 
@@ -129,7 +129,7 @@ Try to load each package to confirm that the installation was successful:
   library(ComplexHeatmap)
   library(biomartRT)
 
-== '''Single Cell RNA-seq''' ==
+== Single Cell RNA-seq ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R" 
 
@@ -166,7 +166,7 @@ Try to load each package to confirm that the installation was successful:
   library(monocle)
 
 
-== '''Pathway Analysis''' ==
+== Pathway Analysis ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R".  
 
