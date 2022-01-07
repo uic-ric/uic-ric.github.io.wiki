@@ -2,11 +2,11 @@
 
 '''Workshop days''' <br>
 
-# TBA: Introduction to R
+# TBA:  Introduction to R
 # TBA:  Introduction to Linux/HPCDay
 # TBA:  Introduction to RNA-Seq
 # TBA:  Introduction to NGS
-# TBA: Introduction to Metagenomics
+# TBA:  Introduction to Metagenomics
 
 '''Venue:''' ONLINE.  NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
