@@ -118,11 +118,16 @@ If you have not already done so, install BiocManager for Bioconductor tools:
       install.packages("BiocManager")
 
 ==== Bioconductor packages ==== 
-Install edgeR, ComplexHeatmap and biomaRt from Bioconductor:
+Install edgeR, ComplexHeatmap and biomartRT from Bioconductor:
+  BiocManager::install("edgeR", update=F)
+  BiocManager::install("ComplexHeatmap", update=F)
+  BiocManager::install("biomartRT", update=F)
 
 ==== Check installations ====
 Try to load each package to confirm that the installation was successful:
-
+  library(edgeR)
+  library(ComplexHeatmap)
+  library(biomartRT)
 
 == '''Single Cell RNA-seq''' ==
 
@@ -174,14 +179,16 @@ If you have not already done so, install BiocManager for Bioconductor tools:
 
 
 ==== Other CRAN packages ==== 
-Install ggplot2, circlize and reshape2 from CRAN:
+ Install ggplot2, circlize and reshape2 from CRAN:
  install.packages('ggplot2')
  install.packages('circlize')
  install.packages('reshape2')
 
+
 ==== Bioconductor packages ==== 
-Install ComplexHeatmap from Bioconductor:
+Install ComplexHeatmapfrom Bioconductor:
   BiocManager::install("ComplexHeatmap", update=F)
+
   
 ==== Check installations ====
 Try to load each package to confirm that the installation was successful:
