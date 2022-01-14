@@ -59,7 +59,7 @@ These are general recommendations for sequencing depth for different types of se
 | 150
 | Longer and paired-end reads are needed for accurate alignments in lower-complexity bisulfite-converted genomes. Aiming for ~30-50x coverage. Anticipate that ~25-40% of reads will not be mappable to the reference.
 |-
-| rowspan="2" | Genomics
+| rowspan="4" | Genomics
 | Variant calling (whole genome)
 | 300M
 | PE
@@ -71,6 +71,18 @@ These are general recommendations for sequencing depth for different types of se
 | PE
 | 150
 | Typical target size is ~40Mb for human/mouse, aiming for ~50-100x coverage. For somatic variant calling, aim for 100-150x coverage.
+|-
+| Variant calling (prokaryotic/small genome)
+| ~2M
+| PE
+| 150
+| Recommended depth is based on ~100x coverage for a 5MB genome. Scale up or down as needed for bigger or smaller genomes.
+|-
+| De novo genome assembly (prokaryotic/small genome)
+| Illumina + Long read
+| PE
+| 150
+| We recommended ~100x coverage from both Illumina and long-read sequencing (PacBio or Nanopore).
 |-
 | rowspan="2" | Metagenomics
 | Shotgun metagenomics
