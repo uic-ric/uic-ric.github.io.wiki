@@ -9,7 +9,7 @@
 # Tues Apr 05: Pathway Analysis
 
 '''Pre-requisite''': "Advanced Topics in R", "Advanced Statistics in edgeR", "Advanced Statistics in edgeR", "Single Cell RNA-seq" and "Pathway Analysis" workshop days assume knowledge and skills that will be covered in the ''' "Introduction to R workshop" '''. Registration for the pre-requisite day is strongly recommended unless the attendee is confident in their abilities, or has attended an RIC Introduction to R workshop in the past. If an attendee opts out of pre-requisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given.
-<br > 
+
 '''Venue:''' ONLINE.  NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
 '''Time:''' Sessions begin promptly at 9 am and end at 4:45 pm.
