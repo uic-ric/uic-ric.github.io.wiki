@@ -114,7 +114,7 @@ Try to load each package to confirm that the installation was successful:
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R".
 
-In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, and  "biomaRt"  prior to the workshop day. If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, and  "circlize"  prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to “Update all/some/none [a/s/n]:” respond with “n”.
 
@@ -127,13 +127,13 @@ If you have not already done so, install BiocManager for Bioconductor tools:
 Install edgeR, ComplexHeatmap and biomartRT from Bioconductor:
   BiocManager::install("edgeR", update=F)
   BiocManager::install("ComplexHeatmap", update=F)
-  BiocManager::install("biomartRT", update=F)
+  BiocManager::install("circlize", update=F)
 
 ==== Check installations ====
 Try to load each package to confirm that the installation was successful:
   library(edgeR)
   library(ComplexHeatmap)
-  library(biomartRT)
+  library(circlize)
 
 == Single Cell RNA-seq ==
 
