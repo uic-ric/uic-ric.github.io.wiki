@@ -114,9 +114,12 @@ Try to load each package to confirm that the installation was successful:
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R".
 
-In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "circlize", and "biomaRt" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "circlize", "biomaRt", and "ggplot2" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to “Update all/some/none [a/s/n]:” respond with “n”.
+
+==== CRAN packages ==== 
+ install.packages('ggplot2')
 
 ==== Bioconductor ==== 
 If you have not already done so, install BiocManager for Bioconductor tools:
@@ -136,13 +139,14 @@ Try to load each package to confirm that the installation was successful:
   library(ComplexHeatmap)
   library(circlize)
   library(biomaRt)
+  library(ggplot2)
 
 
 == Single Cell RNA-seq ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R".
 
-In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", and "monocle". If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", "ggplot2", and "monocle". If you have already installed these packages, there is no need to install them again.
 
 ==== Bioconductor ==== 
 If you have not already done so, install BiocManager for Bioconductor tools:
@@ -159,6 +163,7 @@ Install Matrix, dplyr, and fossil from CRAN:
  install.packages('Matrix')
  install.packages('dplyr')
  install.packages('fossil')
+ install.packages('ggplot2')
 
 ==== Bioconductor packages ==== 
 Install ComplexHeatmap and monocle from Bioconductor:
@@ -173,6 +178,7 @@ Try to load each package to confirm that the installation was successful:
   library(fossil)
   library(ComplexHeatmap)
   library(monocle)
+  library(ggplot2)
 
 
 == Pathway Analysis ==
