@@ -14,6 +14,7 @@
 ## Help for Specific Project Types
 * [[Amplicon sequencing]]
 * [[Differential analysis]]
+* [[Diversity analysis]]
 ## Workshop
 * [[ Summer 2021 ]]
 * [[ Winter-Spring ]]
