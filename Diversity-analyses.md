@@ -77,8 +77,8 @@ The PERMANOVA (Permutational Multivariate Analysis of Variance Using Distance Ma
 * Utilize multi-factor model to adjust for the effects on one factor while testing for the effect of another factor.
 * Assess possible interactions between different factors.  More information about interaction terms can be found at [Interaction terms](https://github.com/uic-ric/uic-ric.github.io/wiki/Differential-analysis#interaction-terms)
 * Test both categorical/discrete factors, e.g. Group A vs. B vs. C, as well as continuous covariates, e.g. age, BMI, weight.
-* Computes an R<sup>2</sub> that expresses the fraction of dissimilarity that can be explained by a particular factor or term.   This can be helpful to assess the relative effect sizes of different factors/covariates.
-* Computes a p value, shown as Pr(>F), using a permutation test that gives the probability the true R<sup>2</sup> is 0, i.e. no effect.
+* Computes an **R<sup>2</sup>** that expresses the fraction of dissimilarity that can be explained by a particular factor or term.   This can be helpful to assess the relative effect sizes of different factors/covariates.
+* Computes a **p** value, shown as Pr(>F), using a permutation test that gives the probability the true R<sup>2</sup> is 0, i.e. no effect.
 
 The following is an example of output from the PERMANOVA/ADONIS test.  In this example a single factor (Group) was tested and was revealed to have an R<sup>2</sup> of 0.127 that was significant, _p_=0.001.   Based the particular system, e.g. model system, human samples or environmental data, what is a "large" or "small" R<sup>2</sup> can vary.  In this particular case, these were clinical data and this could be considered a "strong" R<sup>2</sup> value.  In the table, there is also an item labeled "Residuals" and the R<sup>2</sup> would account for all other dissimilarity not explained by the factors/covariates given.
 
