@@ -30,6 +30,8 @@
 
 [[Differential analysis]]
 
+[[Diversity analyses]]
+
 # Workshop
 
 [[ Summer 2021 ]]
