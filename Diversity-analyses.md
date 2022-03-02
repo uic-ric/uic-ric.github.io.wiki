@@ -56,13 +56,15 @@ The PERMANOVA (Permutational Multivariate Analysis of Variance Using Distance Ma
 * Computes an **R<sup>2</sup>** that expresses the fraction of dissimilarity that can be explained by a particular factor or term.   This can be helpful to assess the relative effect sizes of different factors/covariates.
 * Computes a **p** value, shown as Pr(>F), using a permutation test that gives the probability the true R<sup>2</sup> is 0, i.e. no effect.
 
-The following is an example of output from the PERMANOVA/ADONIS test.  In this example a single factor (Group) was tested and was revealed to have an R<sup>2</sup> of 0.127 that was significant, _p_=0.001.   Based the particular system, e.g. model system, human samples or environmental data, what is a "large" or "small" R<sup>2</sup> can vary.  In this particular case, these were clinical data and this could be considered a "strong" R<sup>2</sup> value.  In the table, there is also an item labeled "Residuals" and the R<sup>2</sup> would account for all other dissimilarity not explained by the factors/covariates given.
+The following is an example of output from the PERMANOVA/ADONIS test.  
 
 | Factor    | Df | SumsOfSqs | MeanSqs | F.Model | R2     | Pr(>F) |
 | --------- | -- | --------- | ------- | ------- | ------ | ------ |
 | Group     | 3  | 0.521     | 0.174   | 2.511   | 0.127  | 0.001  |
 | Residuals | 52 | 3.594     | 0.069   | NA      | 0.873  | NA     |	
 | **Total** | 55 | 4.115     | NA      | NA      | 1.000  | NA     |
+
+In this example a single factor (Group) was tested and was revealed to have an R<sup>2</sup> of 0.127 that was significant, _p_=0.001.   Based the particular system, e.g. model system, human samples or environmental data, what is a "large" or "small" R<sup>2</sup> can vary.  In this particular case, these were clinical data and this could be considered a "strong" R<sup>2</sup> value.  In the table, there is also an item labeled "Residuals" and the R<sup>2</sup> would account for all other dissimilarity not explained by the factors/covariates given.
 
 ### ANOSIM test
 
