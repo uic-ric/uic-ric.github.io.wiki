@@ -66,5 +66,5 @@ The use of eigenvectors results in an ordination space in which the original dis
 
 The end results is that while some fraction of the computed dissimilarities may not be able to be depicted in a only a few dimensions, PCoA preserves the original dissimilarity in the new ordination space and will "prioritize" the dimensions of the dissimilarity space.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_pcoa.png|height=400px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_scree.png|height=400px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_pcoa.png|height=350px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_scree.png|height=350px]]
 
