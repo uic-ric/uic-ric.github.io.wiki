@@ -42,30 +42,6 @@ Typically the following files are provided for an alpha diversity analysis perfo
 * **_values.txt** Tab separated values (tsv) files with the computed dissimilarity indices for the samples.  This file contains a symmetrical matrix, a.k.a. distance matrix, of the values with sample IDs on the columns and rows and at each intersecting cell is the computed dissimilarity index between the two samples.
 * **_plotdata.txt** Tab separated values (tsv) files with plot coordinates for the ordination plots.
 
-## Visualizations
-
-_Non-metric Multidimensional Scaling_ (NMDS) and _Principle Coordinate Analysis_ (PCoA) are the two main methods use to reduce a high-dimensional dissimilarity/distance matrix into something that can be plotted in few (2 - 3) dimensions.  These two techniques have different ways of generating the ordination plots from the dissimilarity matrix and while the results maybe be mostly similar, there can be slight differences.
-
-### Non-metric Multidimensional Scaling (NMDS)
-
-The goal of the NMDS algorithm is to project points in a multi-dimensional space in a fixed set of dimensions, e.g. 2 or 3 dimensions.  This can be thought of as a "flattening" of the multidimensional space.  Is some ways, this akin to the projection of places/features on the round Earth onto a two-dimensional map.  Due to this process, the resulting "projection" may be skewed and apparent distances on the "projection" do not always directly correspond to the actual distances between points/features.  Thus, if two points are a certain distance away on the plot and two other points are twice the distance on the plot one CANNOT assume that the second set of samples were twice as far in the original dissimilarity matrix. 
-
-The amount of "skew" in the distances is typically assess using a stressplot.  This plots the _Ordination distance_ (distance between two given points on the plot) as a function of the _Observed dissimilarity_ (distance between the two entities in the original dissimilarity matrix) for all possible pairs of points.   While it is very unlikely there to be a direct, linear relationship between the _Ordination distance_ and the _Observed dissimilarity_, the fit in the stress plot, as measured by R<sup>2</sup>, can be used to assess how well the NMDS plot is depicting the computed dissimilarity matrix.  Values of 0.9 or higher can be considered very good.
-
-The end result is that while there may be some skew in distances presented in the plot, one is guaranteed a set number of dimensions, e.g. 2 or 3, for the final visualization.
-
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_nmds.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_stressplot.png|height=325px]]
-
-### Principal Coordinate Analysis (PCoA)
-
-This algorithm is related to the Principal Component Analysis (PCA) method used to generate ordination plots from data with multiple features, e.g. gene expression data.  The main difference is that PCoA will utilize a dissimilarity/distance matrix computed between each of the entities (samples) rather than the original feature table for the samples.  Similar to PCA, it computes a set of eigenvectors to set a series of orthogonal axes such that the first axis (PC1) of the ordination space describes the greatest amount of dissimilarity, the second axis (PC2) describes the second greatest amount of dissimilarity.  
-
-The use of eigenvectors results in an ordination space in which the original distance between points is preserved in the space, however there is no limit on the number or dimensions in the ordination space.  Thus, only a portion of the dissimilarity can be depicted if only using the first 2 or 3 ordination axes, e.g. PC1, PC2 and PC3.  A scree plot can be used to assess the amount of dissimilarity that is depicted in the first couple of dimensions and how much dissimilarity is "hidden" in the higher ordination axes, e.g. PC4, PC5, PC6, etc.  The scree plot displays the relative eigenvalues (fraction of dissimilarity depicted) for each axis.  If the first few axes, e.g. PC1 and PC2, account for the majority of the relative eigenvalues then a PCoA plot of the first few axes would be a good representation of the computed dissimilarities.
-
-The end results is that while some fraction of the computed dissimilarities may not be able to be depicted in a only a few dimensions, PCoA preserves the original dissimilarity in the new ordination space and will "prioritize" the dimensions of the dissimilarity space.
-
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_pcoa.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_scree.png|height=325px]]
-
 ## Statistical tests
 
 Due to the nature of the dissimilarity matrix, i.e. numbers are compute between pairs of samples rather than a value per sample, the following statistical tests are typically used to compare the computed dissimilarity indices with experimental factors/covariates.
@@ -112,3 +88,28 @@ The following is an example set of pairwise ANOSIM comparisons with two differen
 | Injury.control | Injury.inulin  | 0.004   | 0.373   | 
 
 Similar to the R<sup>2</sup> in the PERMANOVA/ADONIS test, what constitutes a "large" or "small" **R** depends on the the particular system, e.g. model system, human samples or environmental data.  In this particular case, these were from a study of a host associated microbiome from model system and an R=0.130 this could be considered a "moderate" R value.  If these were environmental samples, one would expect a higher degree of dissimilarity between samples due to more variation in an environmental setting and a R=0.130 would not be considered nearly as strong.
+
+
+## Visualizations
+
+_Non-metric Multidimensional Scaling_ (NMDS) and _Principle Coordinate Analysis_ (PCoA) are the two main methods use to reduce a high-dimensional dissimilarity/distance matrix into something that can be plotted in few (2 - 3) dimensions.  These two techniques have different ways of generating the ordination plots from the dissimilarity matrix and while the results maybe be mostly similar, there can be slight differences.
+
+### Non-metric Multidimensional Scaling (NMDS)
+
+The goal of the NMDS algorithm is to project points in a multi-dimensional space in a fixed set of dimensions, e.g. 2 or 3 dimensions.  This can be thought of as a "flattening" of the multidimensional space.  Is some ways, this akin to the projection of places/features on the round Earth onto a two-dimensional map.  Due to this process, the resulting "projection" may be skewed and apparent distances on the "projection" do not always directly correspond to the actual distances between points/features.  Thus, if two points are a certain distance away on the plot and two other points are twice the distance on the plot one CANNOT assume that the second set of samples were twice as far in the original dissimilarity matrix. 
+
+The amount of "skew" in the distances is typically assess using a stressplot.  This plots the _Ordination distance_ (distance between two given points on the plot) as a function of the _Observed dissimilarity_ (distance between the two entities in the original dissimilarity matrix) for all possible pairs of points.   While it is very unlikely there to be a direct, linear relationship between the _Ordination distance_ and the _Observed dissimilarity_, the fit in the stress plot, as measured by R<sup>2</sup>, can be used to assess how well the NMDS plot is depicting the computed dissimilarity matrix.  Values of 0.9 or higher can be considered very good.
+
+The end result is that while there may be some skew in distances presented in the plot, one is guaranteed a set number of dimensions, e.g. 2 or 3, for the final visualization.
+
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_nmds.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_stressplot.png|height=325px]]
+
+### Principal Coordinate Analysis (PCoA)
+
+This algorithm is related to the Principal Component Analysis (PCA) method used to generate ordination plots from data with multiple features, e.g. gene expression data.  The main difference is that PCoA will utilize a dissimilarity/distance matrix computed between each of the entities (samples) rather than the original feature table for the samples.  Similar to PCA, it computes a set of eigenvectors to set a series of orthogonal axes such that the first axis (PC1) of the ordination space describes the greatest amount of dissimilarity, the second axis (PC2) describes the second greatest amount of dissimilarity.  
+
+The use of eigenvectors results in an ordination space in which the original distance between points is preserved in the space, however there is no limit on the number or dimensions in the ordination space.  Thus, only a portion of the dissimilarity can be depicted if only using the first 2 or 3 ordination axes, e.g. PC1, PC2 and PC3.  A scree plot can be used to assess the amount of dissimilarity that is depicted in the first couple of dimensions and how much dissimilarity is "hidden" in the higher ordination axes, e.g. PC4, PC5, PC6, etc.  The scree plot displays the relative eigenvalues (fraction of dissimilarity depicted) for each axis.  If the first few axes, e.g. PC1 and PC2, account for the majority of the relative eigenvalues then a PCoA plot of the first few axes would be a good representation of the computed dissimilarities.
+
+The end results is that while some fraction of the computed dissimilarities may not be able to be depicted in a only a few dimensions, PCoA preserves the original dissimilarity in the new ordination space and will "prioritize" the dimensions of the dissimilarity space.
+
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_pcoa.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_scree.png|height=325px]]
