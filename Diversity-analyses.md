@@ -25,6 +25,17 @@ Typically the following files are provided for an alpha diversity analysis perfo
 
 A number of different diversity indices can used to compute a quantitative diversity measure.  Granted each of the methods will express or weight different aspects of the diversity of a sample.  While, some indices, e.g. Shannon index, are very good at computing a usable diversity index in most situations other methods may be more applicable based upon the specific goal(s) or hypothesis(es) for your project.
 
+| Index   | Description | Formula  |
+| ------- | ----------- | -------- | 
+| Shannon | Also know as Shannon's entropy.  Value increases with both richness and evenness. | ![](https://render.githubusercontent.com/render/math?math=%5CLarge%20-%5Csum%20p_i%20%5Cln%20p_i) |
+| Simpson | Computes the probability that two entities taken at random from the dataset of interest represent the same type. Value increases with both richness and evenness. | ![](https://render.githubusercontent.com/render/math?math=%5CLarge%20%5Csum%20p_i%5E2) |
+| Inverse Simpson | Inverse of the Simpson's index. | ![](https://render.githubusercontent.com/render/math?math=%5CLARGE%20%5Cfrac%7B1%7D%7B%5Csum%20p_i%5E2%7D) |
+| Fisher's Alpha| Estimated alpha parameter of Fisher's logrithmic series | |
+| Richness | Number of species (unique entities/features) in a sample. | ![](https://render.githubusercontent.com/render/math?math=%5CLarge%20S) |
+| Pielou's eveness | Measure of the evenness within a sample. | ![](https://render.githubusercontent.com/render/math?math=%5CLARGE%20%5Cfrac%7B-%5Csum%20p_i%20%5Cln%20p_i%7D%7B%5Cln%20S%7D) | 
+| Faith's Phylogenetic Diversity | Sum of the total phylogenetic branch lengths for features in a sample.  Requires a phylogenetic tree | 
+
+
 # Beta diversity - Dissimilarity between samples.
 
 ## Overview of results
