@@ -94,7 +94,7 @@ Similar to the R<sup>2</sup> in the PERMANOVA/ADONIS test, what constitutes a "l
 
 ## Visualizations
 
-_Non-metric Multidimensional Scaling_ (NMDS) and _Principle Coordinate Analysis_ (PCoA) are the two main methods use to reduce a high-dimensional dissimilarity/distance matrix into something that can be plotted in few (2 - 3) dimensions.  These two techniques have different ways of generating the ordination plots from the dissimilarity matrix and while the results maybe be mostly similar, there can be slight differences.
+_Non-metric Multidimensional Scaling_ (NMDS) and _Principle Coordinate Analysis_ (PCoA) are the two main methods use to reduce a high-dimensional dissimilarity/distance matrix into something that can be plotted in few (2 or 3) dimensions.  These two techniques have different ways of generating the ordination plots from the dissimilarity matrix and while the results maybe be mostly similar, there can be slight differences.
 
 ### Non-metric Multidimensional Scaling (NMDS)
 
