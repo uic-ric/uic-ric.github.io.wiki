@@ -25,8 +25,6 @@ Typically the following files are provided for an alpha diversity analysis perfo
 
 A number of different diversity indices can used to compute a quantitative diversity measure.  Granted each of the methods will express or weight different aspects of the diversity of a sample.  While, some indices, e.g. Shannon index, are very good at computing a usable diversity index in most situations other methods may be more applicable based upon the specific goal(s) or hypothesis(es) for your project.
 
-
-
 # Beta diversity - Dissimilarity between samples.
 
 ## Overview of results
@@ -35,7 +33,7 @@ Typically the following files are provided for an alpha diversity analysis perfo
 
 * **HTML report** - Contains the results of the analyses including the following key items.
   * Description methods performed, e.g. diversity metric computed and statistical tests.
-  * Results from any statistical tests.  Typically perform the following.
+  * Results from any statistical tests.  Typically we perform the following.  See [Statistical tests](#statistical-tests) for more information about these tests.
     * ADONIS/PERMANOVA - Models the computed dissimilarity indices as a function of the experimental factors/covariates.
     * ANOSIM - Non-parametric test of dissimilarity comparing two or more defined groups.  This test is used for both pairwise comparisons as well as general group tests.
   * Ordination plots using either _Non-metric Multidimensional Scaling_ (NMDS) or _Principal Coordinate Analysis_ (PCoA) to help simplify the high-dimensional data from the compute dissimilarity matrix.  See [Visualizations](#visualizations) for more information about these techniques.
