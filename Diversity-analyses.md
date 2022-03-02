@@ -111,4 +111,4 @@ The following is an example set of pairwise ANOSIM comparisons with two differen
 | Sham.inulin    | Injury.inulin  | 0.013   | 0.300   |
 | Injury.control | Injury.inulin  | 0.004   | 0.373   | 
 
-
+Similar to the R<sup>2</sup> in the PERMANOVA/ADONIS test, what constitutes a "large" or "small" **R** depends on the the particular system, e.g. model system, human samples or environmental data.  In this particular case, these were from a study of a host associated microbiome from model system and an R=0.130 this could be considered a "moderate" R value.  If these were environmental samples, one would expect a higher degree of dissimilarity between samples due to more variation in an environmental setting and a R=0.130 would not be considered nearly as strong.
