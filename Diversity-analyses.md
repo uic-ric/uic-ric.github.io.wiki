@@ -53,6 +53,12 @@ Typically the following files are provided for an alpha diversity analysis perfo
 * **_values.txt** Tab separated values (tsv) files with the computed dissimilarity indices for the samples.  This file contains a symmetrical matrix, a.k.a. distance matrix, of the values with sample IDs on the columns and rows and at each intersecting cell is the computed dissimilarity index between the two samples.
 * **_plotdata.txt** Tab separated values (tsv) files with plot coordinates for the ordination plots.
 
+Details about the various diversity metrics available can be found at the following sites.
+
+* https://www.rdocumentation.org/packages/vegan/versions/2.4-2/topics/vegdist
+* https://drostlab.github.io/philentropy/articles/Introduction.html#distance-measures-1
+* https://www.rdocumentation.org/packages/phyloseq/versions/1.16.2/topics/distance
+
 ## Statistical tests
 
 Due to the nature of the dissimilarity matrix, i.e. numbers are compute between pairs of samples rather than a value per sample, the following statistical tests are typically used to compare the computed dissimilarity indices with experimental factors/covariates.
