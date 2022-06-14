@@ -1,13 +1,12 @@
 = General Information =
 
-'''Workshop days''' <br>
+'''Workshop days'''
 
 # Mon Aug 1 : Introduction to R
 # Tue Aug 2 : Introduction to Linux/HPCDay
 # Wed Aug 3 : Introduction to RNA-Seq
 # Thur Aug 4: Introduction to NGS
 # Fri Aug 5 : Introduction to Metagenomics
-
 
 '''Venue: In-person and Virtual:''' 
 
@@ -66,7 +65,7 @@ The following URLs have instructions for setting up a dual display for different
 
 = Things to install prior to the workshop =
 
-== '''Introduction to R''' ==
+== Introduction to R ==
 
 ==== Install R on your laptop ====
 The following are links to installation instructions for R.  We will be using v4 for the workshop. Please use the link that corresponds to the operating system on your laptop.
@@ -111,7 +110,7 @@ Mac  <br>
 If you have a MacOS computer, install an SFTP client.  
 * We recommend CyberDuck: https://cyberduck.io/
 
-== '''Introduction to RNAseq''' ==
+== Introduction to RNAseq ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R" 
 
@@ -130,14 +129,14 @@ Try to load each package to confirm that the installation was successful:
   library(biomaRt)
 
 
-== '''Introduction to NGS''' ==
+== Introduction to NGS ==
 
 Install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
 
 https://software.broadinstitute.org/software/igv/download
 
 
-== '''Introduction to Metagenomics''' ==
+== Introduction to Metagenomics ==
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R". 
 
@@ -161,14 +160,18 @@ Try to load each package to confirm that the installation was successful:
 
 = Helpful Resources =
 
-== '''Cheatsheets''' ==
+== Cheatsheets ==
 
 We have also gathered a number of cheat-sheets that will be useful for many of our different workshops.  These cheat-sheets are available at 
 
 https://uofi.box.com/v/ricworkshops-cheatsheets
 
-== '''Tutorials''' ==
+== Tutorials ==
 
 We have also prepared tutorial videos describing, e.g., using SFTP clients to download data from a server. These may be useful to review prior to the workshops, in particular the Linux/HPC day, and may serve as a reference after the workshops as well. You can find a listing of these tutorials here:
 
 https://wiki.cri.uic.edu/index.php/Tutorials
+
+== Previous years ==
+
+[[ Summer 2021 ]]
