@@ -37,7 +37,3 @@
 [[ Winter-Spring ]]
 
 [[ Summer ]]
-
-## Previous years
-
-[[ Summer 2021 ]]
