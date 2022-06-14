@@ -10,7 +10,7 @@
 
 '''Venue: In-person and Virtual:''' 
 
-* Venue: In-person: In-Person: Molecular Biology Research Building (MBRB), Rm 1152 (ONLY for people who registered for the In-person workshop)
+* Venue: In-person: Molecular Biology Research Building (MBRB), Rm 1152 (ONLY for people who registered for the In-person workshop)
 
 * Venue - Virtual Online: NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
