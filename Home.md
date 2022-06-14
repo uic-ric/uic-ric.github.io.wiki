@@ -34,8 +34,10 @@
 
 # Workshop
 
-[[ Summer 2021 ]]
-
 [[ Winter-Spring ]]
 
 [[ Summer ]]
+
+## Previous years
+
+[[ Summer 2021 ]]
