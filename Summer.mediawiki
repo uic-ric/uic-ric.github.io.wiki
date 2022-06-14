@@ -2,13 +2,18 @@
 
 '''Workshop days''' <br>
 
-# TBA:  Introduction to R
-# TBA:  Introduction to Linux/HPCDay
-# TBA:  Introduction to RNA-Seq
-# TBA:  Introduction to NGS
-# TBA:  Introduction to Metagenomics
+# Mon Aug 1 : Introduction to R
+# Tue Aug 2 : Introduction to Linux/HPCDay
+# Wed Aug 3 : Introduction to RNA-Seq
+# Thur Aug 4: Introduction to NGS
+# Fri Aug 5 : Introduction to Metagenomics
 
-'''Venue:''' ONLINE.  NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
+
+'''Venue: In-person and Virtual:''' 
+
+* Venue: In-person: In-Person: Molecular Biology Research Building (MBRB), Rm 1152 (ONLY for people who registered for the In-person workshop)
+
+* Venue - Virtual Online: NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
 '''Time:''' Sessions begin promptly at 9 am and end at 4:45 pm.
 
@@ -113,6 +118,13 @@ To install these packages, open an RStudio session and in the Console window, in
  install.packages("BiocManager")
  BiocManager::install(c("edgeR", "ComplexHeatmap","biomaRt"), update=F)
 
+==== Check installations ====
+
+Try to load each package to confirm that the installation was successful:
+  library(edgeR)
+  library(ComplexHeatmap)
+  library(biomaRt)
+
 
 == '''Introduction to NGS''' ==
 
@@ -137,6 +149,11 @@ Install vegan package via CRAN. <br>
 If you were asked for a CRAN mirror site, please select one which is close to your location: e.g. “USA (IN)”
  install.packages("vegan")
 
+
+==== Check installations ====
+
+Try to load each package to confirm that the installation was successful:
+  library(vegan)
 
 = Helpful Resources =
 
