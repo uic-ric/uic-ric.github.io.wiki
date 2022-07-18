@@ -6,12 +6,15 @@ SSH/SFTP servers can utilize private/public key pairs for authentication.  With 
 
 = macOS or Linux =
 
-1. Open a command line window.  On macOS use the “Terminal” application
+1. Open a command line window.  On macOS use the “Terminal” application (Go to "Applications", then "Utilities", and choose the "Terminal" application).
 
-2. Execute the command “ssh-keygen”.  Be sure to use a key size of at least 2048 bit.  This is set using the “-b” argument.   Key sizes should be powers of 2, i.e. 2048, 4098, 8192, etc.  If you have an existing key pair and wish to generate a new one, use the “-f” to specify the output file.
+2. Execute the command “ssh-keygen”.  Be sure to use a key size of at least 2048 bit.  This is set using the “-b” argument.   Key sizes should be powers of 2, i.e. 2048, 4098, 8192, etc.  If you have an existing key pair and wish to generate a new one, use the “-f” to specify the output file. Recommended command:
  [user@server ~]$ ssh-keygen –b 2048
 
-3. Follow the instructions to generate the key pair.  It is recommended to set a key passphrase, when prompted, to encrypt your private key in order to prevent it from being used if stolen.
+3. Follow the instructions to generate the key pair.  It is recommended to set a key passphrase, when prompted, to encrypt your private key in order to prevent it from being used if stolen. '''You MUST remember this passphrase, as it is required to use the ssh key in the future.''' We recommend storing the key using the default name and location.
+
+'''If we have requested you to send us your public key prior to a workshop, you are now done.''' Please copy/paste your public key and send it to us in an email. You can view your key in the Terminal with this command, and copy the text to the body of an email:
+ [user@server ~]$ cat ~/.ssh/id_rsa.pub
 
 4. If you need to add the public key to an authorized_keys file or send to a service for access, use the contents of the “.pub” file created.
 
@@ -33,6 +36,10 @@ These instructions assume that PuTTY is installed on your system.  If not, you c
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Puttygen03.png|400px|PuttyGen dialog with generated key]]
 </div>
 4. Save both the public and private key files for later usage by clicking the '''Save public key''' and '''Save private key'''. It is recommended to set a key passphrase (see above dialog) to encrypt your private key in order to prevent it from being used if stolen. 
+
+'''NOTE: You MUST remember this passphrase, as it is required to use the ssh key in the future.'''
+
+'''If we have requested you to send us your public key prior to a workshop, you are now done.''' Please copy/paste your public key from Putty and send it to us in an email.
 
 If you need to add the public key to an authorized_keys file or send to a service for access, use the text in box titled ''Public key for pasting into OpenSSH authorized_keys file''
 
