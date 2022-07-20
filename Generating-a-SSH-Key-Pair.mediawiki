@@ -54,7 +54,7 @@ If you need to add the public key to an authorized_keys file or send to a servic
 
 3. Select your private key using in the ''Authentication parameters'' section of the dialog
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Winscp01.png|400px|WinSCP login dialog]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Winscp02.png|400px|WinSCP Authentication parameters]]
 </div>
 
 4. Click '''OK'''
