@@ -71,7 +71,7 @@ The following URLs have instructions for setting up a dual display for different
 The following are links to installation instructions for R.  We will be using v4 for the workshop. Please use the link that corresponds to the operating system on your laptop.
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
-** Note for **Mac M1 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
+** Note for '''Mac M1 users''': we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to [mailto:cribioinfo@uic.edu cribioinfo@uic.edu].
 
 If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at http://public-data.cri.uic.edu/updateR.html
@@ -83,7 +83,7 @@ Once you have R installed, please install RStudio.  The following link has insta
 ==== Install Rtools ====
 This is a set of tools that allows R to compile certain packages.  Please use the link that corresponds to the operating system on your laptop.
 * Windows: https://cran.rstudio.com/bin/windows/Rtools/
-* macOS (install Xcode and GNU Fortran compiler): https://mac.r-project.org/tools/
+* macOS ('''''ONLY need install Xcode and GNU Fortran compiler'''''): https://mac.r-project.org/tools/
 
 ==== XQuartz (Mac users only) ====
 This installs the XQuartz terminal for Mac, which is a necessary external dependency for Cairo, which in turn is used by the ComplexHeatmap package to draw heatmaps.
