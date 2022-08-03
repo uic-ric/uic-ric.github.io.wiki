@@ -74,11 +74,30 @@ The following are links to installation instructions for R.  We will be using v4
 ** Note for '''Mac M1 users''': we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to [mailto:cribioinfo@uic.edu cribioinfo@uic.edu].
 
-If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at http://public-data.cri.uic.edu/updateR.html
+If you have an older version of R installed on your laptop please update to v4.  
+
+==== Updating R ====
+
+===== Windows =====
+
+To update R on Windows, try using the package <code>installr</code> (only for Windows)
+
+1. Open R and install and load <code>installr</code>.
+    > install.packages("installr")
+    > library(installr)
+2. In R, execute the <code>updateR()</code> function. This will start the updating process of your R installation by: "finding the latest R version, downloading it, running the installer, deleting the installation file, copy and updating old packages to the new R installation."
+
+===== macOS =====
+
+On Mac, you can simply download and install the newest version of R from [https://cloud.r-project.org/bin/macosx/]. When you restart RStudio, it will use the updated version of R.
 
 ==== Install RStudio ====
 Once you have R installed, please install RStudio.  The following link has installation instructions and links to the installers for different operating systems.
 * Rstudio: https://www.rstudio.com/products/rstudio/download/#download
+
+==== Updating RStudio ====
+
+If you need to update an existing RStudio installation from within RStudio, go to '''Help''' > '''Check for Updates''' to install newer version of RStudio.
 
 ==== Install Rtools ====
 This is a set of tools that allows R to compile certain packages.  Please use the link that corresponds to the operating system on your laptop.
