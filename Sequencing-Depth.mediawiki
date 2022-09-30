@@ -86,7 +86,7 @@ These are general recommendations for sequencing depth for different types of se
 |-
 | rowspan="2" | Metagenomics
 | Shotgun metagenomics
-| 1-20M
+| 10-20M
 | PE
 | 150, 250 preferred
 | For short-read annotation approaches only, overlapping paired-end reads is recommended. For combined short-read annotation and de novo assembly, then larger inserts are recommended. Even longer reads are becoming possible – PacBio, Oxford Nanopore, synthetic long-read technologies.
