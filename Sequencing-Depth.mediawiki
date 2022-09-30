@@ -92,7 +92,7 @@ These are general recommendations for sequencing depth for different types of se
 | For short-read annotation approaches only, overlapping paired-end reads is recommended. For combined short-read annotation and de novo assembly, then larger inserts are recommended. Even longer reads are becoming possible – PacBio, Oxford Nanopore, synthetic long-read technologies.
 |-
 | Amplicon metagenomics
-| 10-100k
+| 10-50k
 | PE
 | 150-300, depending on amplicon length
 | There should be a minimum of 20bp overlap between PE reads for merging of forward and reverse reads. Some amplicons are too long to be fully sequenced by Illumina sequencers. Long read sequencing can be achieved with PacBio, Oxford Nanopore and synthetic long-read sequencing (Loop Genomics).
