@@ -96,3 +96,7 @@ This will open the "Copy project data to Box" page.  '''NOTE''': If this is the 
 # Click the "Start Transfer" button to start copying files to Google Drive.
 
 '''NOTE''': One the transfer job is started you should see a job status page with a progress bar showing the status of the transfer.  The RRC Data Portal server is actually handling the copying of the files and it is ''NOT'' necessary to keep you browser open once the job has started.
+
+= Data Retention =
+
+Old or inactive projects are subject to periodic removal from the Data Portal. Please see https://data.rrc.uic.edu/resources/policies.jsp for the current RIC data retention policy.
