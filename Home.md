@@ -12,6 +12,10 @@
 
 [[Downloading data from BaseSpace]]
 
+[[Downloading data from Novogene]]
+
+[[Downloading data from SRA]]
+
 ## Other help pages
 
 [[Generating a SSH Key Pair]]
