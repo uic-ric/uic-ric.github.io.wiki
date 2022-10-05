@@ -1,0 +1,17 @@
+=Login in=
+
+# Login to extreme/Saber. Start a screen session
+
+=Data Download=
+
+#Load SRA Toolkit modules
+```
+ module load 
+```
+# Download data using fasterq-dump 
+
+```
+fasterq-dump -
+
+Example 
+fasterq-dump SRR000001
