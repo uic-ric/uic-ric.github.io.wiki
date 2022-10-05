@@ -7,7 +7,7 @@
 
 =Downloading data=
 * Start a screen session to download the data
-* Using novagene download URL, username, password, and data download directory structure - create wget command to download the data
+* Using novagene download URL, username, password, and data download directory path - create wget command to download the data
 * Example
 ** url ftp://128.120.88.242/
 ** username P202SC1_20201118_LbMS
