@@ -60,3 +60,10 @@ The following are files that are typically included in the basic processing resu
 * '''taxa_relative.zip''' - ZIP archive of taxonomic summaries, in tab-delimited tables and BIOM format, of the relative read counts from phylum to species level
 
 [https://public-data.cri.uic.edu/examples/amplicon/release.html Example results]
+
+=== Synthetic Rhodanobacter Spike-In ===
+
+For some projects, a synthetic spike-in will be added to the samples to out compete (possibly mask) any background DNA or act as an internal standard.   Typically the UIC Research Resources Center will utilize a synthetic spike-in in which the primer regions are derived from the 16S of a ''Rhodanobacter'' with the regions between the primers replaced with sequences derived from a Eukaryote.  When processing samples with the Synthetic Spike-In, RIC will utilize a custom annotation reference that will identify the Spike-In sequences as <code>Synthetic_Rhodanobacter_Spike-In</code>.  
+'''Be sure to remove the Spike-In sequence counts from your data before any analyses!'''
+
+[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Synthetic_Rhodanobacter_Spike-In Map.png|800px|Synthetic spike-in]]
