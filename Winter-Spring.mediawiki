@@ -42,7 +42,7 @@ If you already have Zoom installed on your computer, be sure to update Zoom prio
 
 If you have any questions please contact us at [mailto:cribioinfo@uic.edu cribioinfo@uic.edu].
 
-== "Tips for using Zoom" ==
+== Tips for using Zoom ==
 
 * Raising your hand. Click on the “Raise Hand” button near the bottom of the “Participants” window. Once a panelist has responded to you please “lower your hand” by clicking on the Lower button
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Zoom_RaiseHand.png|width=400px]]
