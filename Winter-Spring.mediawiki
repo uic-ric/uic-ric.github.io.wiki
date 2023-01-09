@@ -1,4 +1,4 @@
-= General_Information =
+= General Information =
 
 '''Workshop days''' <br>
 
@@ -23,7 +23,7 @@
 
 If you have any questions please contact us at cribioinfo@uic.edu.
 
-= General_guidelines_for_using_Zoom =
+= General guidelines for using_Zoom =
 
 On the day of the workshop, all members of the Research Informatics Core will be logged-in as co-hosts for the Zoom event and any one of us will be available to answer questions or provide assistance during the exercises.   The members of RIC will be in communication with each other during the entirety of the workshop and will be able to coordinate assistance to any attendees in need.
 
