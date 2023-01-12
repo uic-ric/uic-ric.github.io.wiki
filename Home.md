@@ -38,6 +38,6 @@
 
 # Workshop
 
-[[ Winter-Spring ]]
+[Winter-Spring](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring)
 
-[[ Summer ]]
+[Summer](https://github.com/uic-ric/workshop-data/wiki/Summer)
