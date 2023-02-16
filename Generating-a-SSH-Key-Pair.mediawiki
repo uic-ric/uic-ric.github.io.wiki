@@ -16,7 +16,7 @@ SSH/SFTP servers can utilize private/public key pairs for authentication.  With 
 '''If we have requested you to send us your public key prior to a workshop, you are now done.''' Please copy/paste your public key and send it to us in an email. You can view your key in the Terminal with this command, and copy the text to the body of an email:
  [user@server ~]$ cat ~/.ssh/id_rsa.pub
 
-4. If you need to add the public key to an authorized_keys file or send to a service for access, use the contents of the “.pub” file created.
+4. If you need to add the public key to an authorized_keys file or send to a service for access, such as for SFTP access to the RRC Data Portal, use the contents of the “.pub” file created.
 
 If you are using a recent version of MacOS or Linux, you should be able to copy your public key to a remote system using the “ssh-copy-id” command.  When using the "ssh-copy-id" command specify your login ID and the remote server name in the same manner as if you were using the "ssh" command.  For example.
   [user@server ~]$ ssh-copy-id <username>@<remote system>
@@ -41,7 +41,7 @@ These instructions assume that PuTTY is installed on your system.  If not, you c
 
 '''If we have requested you to send us your public key prior to a workshop, you are now done.''' Please copy/paste your public key from Putty and send it to us in an email.
 
-If you need to add the public key to an authorized_keys file or send to a service for access, use the text in box titled ''Public key for pasting into OpenSSH authorized_keys file''
+If you need to add the public key to an authorized_keys file or send to a service for access, such as for SFTP access to the RRC Data Portal, use the text in box titled ''Public key for pasting into OpenSSH authorized_keys file''
 
 == Setting up WinSCP to use a keypair ==
 
