@@ -87,6 +87,8 @@ This will open the "Copy project data to Box" page.  '''NOTE''': If this is the 
 
 == Downloading many files through SFTP ==
 
+'''NOTICE: In the near future the SFTP download feature of the Data Portal will be disabled. We recommend all users use either Copy to Box or Copy to Google Drive features for downloading large projects.'''
+
 # You will need an SFTP client for this. We recommend [https://winscp.net/eng/index.php WinSCP] for Windows users, and [https://cyberduck.io CyberDuck] for Mac users. You may also use SFTP on the command line from Mac or Linux computers.
 # Follow the instructions for [[Generating a SSH Key Pair]] (NOTE: Windows users will also need to install [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html Putty] for this)''. Note that ssh keys are unique signatures for your specific desktop computer. If you plan to access the Data Portal via SFTP from more than one computer, you will need to set up ssh keys for each computer you plan to access from.''
 # On the Data Portal:
