@@ -67,3 +67,30 @@ For some projects, a synthetic spike-in will be added to the samples to out comp
 '''Be sure to remove the Spike-In sequence counts from your data before any analyses!'''
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Synthetic_Rhodanobacter_Spike-In Map.png|800px|Synthetic spike-in]]
+
+== Primer design ==
+
+You will need to determine what to target in your experiment. For example, in 16S amplicon sequencing different conserved segments of the 16S can be targeted by different combinations of primers. We strongly encourage working with the RIC and Genomics Core Facilities in determining this. Factors to consider include:
+* Longer amplicons will give higher taxonomic specificity.
+* Amplicons need to be fully covered by paired-end sequences, with sufficient overlap to merge reads. Amplicons that are too long will result in sub-optimal results.
+** We recommend aiming for a minimum 50bp overlap between read ends to ensure that the majority of reads are merge-able, as some species may have longer variable regions in the targeted region. For example, if the expected amplicon size is 550bp, libraries should be sequenced at 2x300bp to give 600bp total length.
+* Different amplicons will give quantitatively different results due to primer biases. Results from the same sample but using different amplicons will not be comparable.
+
+{| class="wikitable"
+style="margin:auto"
+|+ '''Estimated amplicon lengths, based on positions in E. coli 16S gene'''
+|-
+! !! 8F !! 341F !! 515F !! 967F
+|-
+| '''534R''' || 526 || 193 || - || -
+|-
+| '''806R''' || 798 || 465 || 291 || -
+|-
+| '''926R''' || 918 || 585 || 411 || -
+|-
+| '''1046R''' || 1038 || 705 || 531 || 79
+|}
+
+'''Cross-species variability relative to position in E. coli 16S gene.''' Commonly targeted variable regions (e.g., V1, V2) are indicated.
+[[https://github.com/uic-ric/uic-ric.github.io/blob/c21b4658a56d792bebf1f7214ab3810d02782b9d/16S%20regions%20E%20coli.png|400px|16S conserved regions]]
+
