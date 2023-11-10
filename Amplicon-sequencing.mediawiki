@@ -68,7 +68,7 @@ For some projects, a synthetic spike-in will be added to the samples to out comp
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Synthetic_Rhodanobacter_Spike-In Map.png|800px|Synthetic spike-in]]
 
-== Primer design ==
+= Primer design =
 
 You will need to determine what to target in your experiment. For example, in 16S amplicon sequencing different conserved segments of the 16S can be targeted by different combinations of primers. We strongly encourage working with the RIC and Genomics Core Facilities in determining this. Factors to consider include:
 * Longer amplicons will give higher taxonomic specificity.
