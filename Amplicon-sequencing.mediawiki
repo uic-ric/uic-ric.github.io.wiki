@@ -70,11 +70,13 @@ For some projects, a synthetic spike-in will be added to the samples to out comp
 
 = Primer design =
 
-You will need to determine what to target in your experiment. For example, in 16S amplicon sequencing different conserved segments of the 16S can be targeted by different combinations of primers. We strongly encourage working with the RIC and Genomics Core Facilities in determining this. Factors to consider include:
+You will need to determine what to target in your experiment. For example, in 16S amplicon sequencing, different conserved segments of the 16S can be targeted by different combinations of primers. We strongly encourage working with the RIC and Genomics Core Facilities in determining the amplicon to sequence. Factors to consider include:
 * Longer amplicons will give higher taxonomic specificity.
-* Amplicons need to be fully covered by paired-end sequences, with sufficient overlap to merge reads. Amplicons that are too long will result in sub-optimal results.
+* Amplicons cannot be too long.
+** Amplicons need to be fully covered by paired-end sequences, with sufficient overlap to merge reads.
 ** We recommend aiming for a minimum 50bp overlap between read ends to ensure that the majority of reads are merge-able, as some species may have longer variable regions in the targeted region. For example, if the expected amplicon size is 550bp, libraries should be sequenced at 2x300bp to give 600bp total length.
-* Different amplicons will give quantitatively different results due to primer biases. Results from the same sample but using different amplicons will not be comparable.
+** Refer to the table below for approximate amplicon sizes given different common primer choices.
+* Different amplicons will give quantitatively different results due to primer biases. Data generated from different amplicons will not be comparable.
 
 {| class="wikitable"
 style="margin:auto"
