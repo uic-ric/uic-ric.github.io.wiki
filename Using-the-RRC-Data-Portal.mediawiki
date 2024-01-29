@@ -85,20 +85,6 @@ This will open the "Copy project data to Box" page.  '''NOTE''': If this is the 
 
 '''NOTE''': One the transfer job is started you should see a job status page with a progress bar showing the status of the transfer.  The RRC Data Portal server is actually handling the copying of the files and it is ''NOT'' necessary to keep you browser open once the job has started.
 
-== Downloading many files through SFTP ==
-
-'''NOTICE: In the near future the SFTP download feature of the Data Portal will be disabled. We recommend all users use either Copy to Box or Copy to Google Drive features for downloading large projects.'''
-
-# You will need an SFTP client for this. We recommend [https://winscp.net/eng/index.php WinSCP] for Windows users, and [https://cyberduck.io CyberDuck] for Mac users. You may also use SFTP on the command line from Mac or Linux computers.
-# Follow the instructions for [[Generating a SSH Key Pair]] (NOTE: Windows users will also need to install [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html Putty] for this)''. Note that ssh keys are unique signatures for your specific desktop computer. If you plan to access the Data Portal via SFTP from more than one computer, you will need to set up ssh keys for each computer you plan to access from.''
-# On the Data Portal:
-#* Click the "SFTP Download" link from the project you wish to browse.
-#* Click on "Manage SFTP keys". Copy-paste your ''public key'' into the '''New SSH Key''' text box and click "Add key".
-# On your SFTP client:
-#* Enter <code>data.rrc.uic.edu</code> as the hostname
-#* Enter <code>fetch</code> as the username. Do '''NOT''' use your email address or any other username. All users use the "fetch" username, and project-specific access is granted through your ssh key.
-#* If your ssh key is has been configured properly, you should be logged in and be able to browse your projects on the Data Portal. Follow the instructions for your SFTP client to download files as needed.
-
 = Data Retention =
 
 Old or inactive projects are subject to periodic removal from the Data Portal. Please see https://data.rrc.uic.edu/resources/policies.jsp for the current RIC data retention policy.
