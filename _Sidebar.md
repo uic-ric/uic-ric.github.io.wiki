@@ -20,6 +20,7 @@
 * [[Amplicon sequencing]]
 * [[Differential analysis]]
 * [[Diversity analyses]]
+* [[Enrichment analyses]]
 ## Workshop
 * [[ Winter-Spring ]]
 * [[ Summer ]]
