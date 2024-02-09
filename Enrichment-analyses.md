@@ -18,7 +18,7 @@ A key benefit of this mode of analysis is that you just need a list of selected 
 * From variant calling data, genes that had particular types of variants, e.g. synonymous vs. non-synonymous.
 * From epigenomics experiment (ChIP-seq, ATAC-seq), genes downstream of peaks of interest.
 
-However, one main disadvantage of this type of analysis is that any sort ranking or degree of significant is lost.  It only matters if the feature is in the selected list vs. not.  If the selection include all genes that were significantly different with a q < 0.05 a gene with a very small q value (1e-15) would be treated the same as a gene with q=0.042.  Furthermore the direction in the data, e.g. increased in treatment vs. control, is also lost.  One work-around could be to setup separate lists for features that increase vs. those that decreased.  F
+However, one main disadvantage of this type of analysis is that any sort ranking or degree of significant is lost.  It only matters if the feature is in the selected list vs. not.  If the selection include all genes that were significantly different with a q < 0.05 a gene with a very small q value (1e-15) would be treated the same as a gene with q=0.042.  Furthermore the direction in the data, e.g. increased in treatment vs. control, is also lost.  One work-around can be to set up separate lists for features that increase vs. those that decreased.
 
 ## Overview of results
 
@@ -40,4 +40,6 @@ For analyses performed by RIC you may receive a XLSX spreadsheet with the follow
 
 # GSEA - Gene Set Enrichment Analysis
 
-GSEA is a statistic that looks for over-represented features in a ranked list of features.  In this type of analysis the results will inherently have an up vs. down due to the ranking of the features.  Due to the ranking nature, an initial differential analysis of the data is not required as one would provide the information for all of the features.  The main drawback for this type of analysis is that it tends to best suited for pairwise comparisons and it is difficult to apply GSEA in situations with multiple group comparisons, e.g. ANOVA test, or non-quantitative instances (variant calling and epigenomics).
+GSEA is a statistic that looks for over-represented features in a ranked list of features.  In this type of analysis the results will inherently have an up vs. down due to the ranking of the features.  Due to the ranking nature, an initial differential analysis of the data is not required as one would provide the information for all of the features, though one can use differential statistics to create a ranking metric for the features.
+
+The main drawback for this type of analysis is that it only addresses pairwise comparisons, making it difficult to apply in multiple group comparisons, such as an ANOVA test or genes from a clustering result, or non-quantitative instances (e.g., a list of genes with damaging variants).
