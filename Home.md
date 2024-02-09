@@ -36,6 +36,8 @@
 
 [[Diversity analyses]]
 
+[[Enrichment analyses]] - Also know as pathway analyses
+
 # Workshop
 
 [Winter-Spring](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring)
