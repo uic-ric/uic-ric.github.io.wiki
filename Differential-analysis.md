@@ -16,7 +16,7 @@ When you are provided a set of differential results these may come as an Excel s
 
 When performing differential analysis, counts of the features needs to be comparable between samples.  An increase sequencing depth should result in an increase in the raw counts for each feature.  Thus, the raw counts need to be normalized before analysis.  Standard unit is CPM (counts per million), also sometimes TPM (transcripts per million), or RPM (reads per million).
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Cpm_equation.png|align=center|width=400px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Cpm_equation.png|align=center|width=400px]]
 
 In essence, CPM is equal to percent &times; 1 million
 
@@ -24,7 +24,7 @@ In essence, CPM is equal to percent &times; 1 million
 
 Sometimes CPM values can be skewed if there are a few very highly expressed/abundant features. TMM normalization will calculate an extra factor under the assumption that most features have log-fold-change of 0 (no change).  TMM stands for _trimmed mean of M-values_.  The _trimmed mean_ indicates that the  top and bottom percent of features are excluded when calculating the normalization factor. However, these features are still included when performing the statistical comparisons.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Cpm_tmm.png|center|800px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Cpm_tmm.png|center|800px]]
 
 In this example, CPM normalization results in extremely highly expressed genes in some samples driving down the mean expression for all other genes. TMM normalization corrects for this effect – compare the median values across samples with CPM+TMM normalization.
 
@@ -65,10 +65,10 @@ The results from a generalized linear model may include interaction terms betwee
 <table>
  <tr><th colspan="2">Independent vs. interacting factors</th></tr>
  <tr></tr>
- <tr><td width="300px"><img src="https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/InteractionTerm_none.png" width="300px">
+ <tr><td width="300px"><img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/InteractionTerm_none.png" width="300px">
       <p>Expression increases with treatment and in mutant, effects are additive. The effect of treatment and genotype are independent of each other</p>
     </td>
-    <td width="300px"><img src="https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/InteractionTerm_interaction.png" width="300px">
+    <td width="300px"><img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/InteractionTerm_interaction.png" width="300px">
       <p>Expression increases with treatment for WT, but decreases for Mut. To know the effect of treatment one must also know the genotype</p>
     </td>
   </tr>
