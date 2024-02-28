@@ -10,7 +10,7 @@ Log in to the Data Portal at [https://data.rrc.uic.edu data.rrc.uic.edu]
 
 Once you login to the data portal you should see a view of recent projects and recent releases for your projects.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal00.png|700px|Data portal main page]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_portal00.png|700px|Data portal main page]]
 
 To access one of your projects, click on the project in the '''Recent Projects''' table ''OR'' click on the '''Projects'''  menu item below the RRC Data Portal header.
 
@@ -25,7 +25,7 @@ To access one of your projects, click on the project in the '''Recent Projects''
 
 More: [[Guide on reading and interpreting results]]
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal01.png|700px|Data portal project view]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_portal01.png|700px|Data portal project view]]
 
 = Sharing data =
 
@@ -39,7 +39,7 @@ Certain users may be designated as ''Owners'' of a project, which allows them to
 *** If the user is a non-UIC user, be sure to use an email that is tied to an existing Basespace account.
 ** ''To facilitate easy data sharing, this type of collaborative sharing can be done without involvement of RRC staff.''
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_portal02.png|700px|Project membership view]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_portal02.png|700px|Project membership view]]
 
 = Downloading data =
 
@@ -56,11 +56,11 @@ Click the file you'd like to download. If it opens in the browser instead of dow
 
 From the main page for a Project click on "Copy to..." and select "Box".
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_Portal_cloud_copy.png|500px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_Portal_cloud_copy.png|500px]]
 
 This will open the "Copy project data to Box" page.  '''NOTE''': If this is the first time you are using Box, it may prompt you to allow the RRC Data Portal to use Box.  Please allow the RRC Data Portal application access to Box and then it should display the "Copy project data to Box" page.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_Portal_box_copy.png|700px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_Portal_box_copy.png|700px]]
 
 # Select the destination folder on Box.  Double click on a folder to view any subfolders. 
 # If desired, check "Create a subfolder with the project name" to have the Data Portal automatically create a folder for the Project.  If not selected all the files will be copied to the Box folder selected.
@@ -72,14 +72,14 @@ This will open the "Copy project data to Box" page.  '''NOTE''': If this is the 
 
 From the main page for a Project click on "Copy to..." and select "Google Drive".
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_Portal_cloud_copy.png|500px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_Portal_cloud_copy.png|500px]]
 
 This will open the "Copy project data to Box" page.  '''NOTE''': If this is the first time you are using Google Drive, it may prompt you to allow the RRC Data Portal to use Google Drive.  Please allow the RRC Data Portal application access to Google Drive and then it should display the "Copy project data to Google Drive" page.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_Portal_google_drive_copy_1.png|700px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_Portal_google_drive_copy_1.png|700px]]
 
 # Select the destination folder on Google Drive.  Double click on a folder to view any subfolders. 
-# Click the "Select" button to select the folder. [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Data_Portal_google_drive_copy_2.png|700px]]
+# Click the "Select" button to select the folder. [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Data_Portal_google_drive_copy_2.png|700px]]
 # If desired, check "Create a subfolder with the project name" to have the Data Portal automatically create a folder for the Project.  If not selected all the files will be copied to the Google Drive folder selected.
 # Click the "Start Transfer" button to start copying files to Google Drive.
 
