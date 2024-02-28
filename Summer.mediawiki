@@ -48,7 +48,7 @@ For details on using reactions, including raising your hand, and the chat in Zoo
 * '''Raising your hand'''. Click on the "Reactions" icon in the Zoom toolbar at the bottom of the Zoom window.  Then click "Raise hand" in the popup dialog.  Once a panelist has responded to you please “lower your hand” by clicking on the Lower button. '''''After you have “raised your hand” be sure to open the Chat panel as a panelist will likely contact you via chat.'''''
 
 * '''Providing Feedback'''. If you find that the pace of instruction is to too fast or too slow, you can use the feedback buttons in the "Reactions" popup. Use “go slower” if you think the pace is too fast and use “go faster” if you think the pace of instruction is too slow.
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Zoom_feedback.jpg|width=400px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Zoom_feedback.jpg|width=400px]]
 
 = Desktop/Laptop Requirements =
 

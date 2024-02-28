@@ -121,7 +121,7 @@ The amount of "skew" in the distances is typically assess using a stressplot.  T
 
 The end result is that while there may be some skew in distances presented in the plot, one is guaranteed a set number of dimensions, e.g. 2 or 3, for the final visualization.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_nmds.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_stressplot.png|height=325px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/beta_div_nmds.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/beta_div_stressplot.png|height=325px]]
 
 ### Principal Coordinate Analysis (PCoA)
 
@@ -131,4 +131,4 @@ The use of eigenvectors results in an ordination space in which the original dis
 
 The end results is that while some fraction of the computed dissimilarities may not be able to be depicted in a only a few dimensions, PCoA preserves the original dissimilarity in the new ordination space and will "prioritize" the dimensions of the dissimilarity space.
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_pcoa.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/beta_div_scree.png|height=325px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/beta_div_pcoa.png|height=325px]] [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/beta_div_scree.png|height=325px]]

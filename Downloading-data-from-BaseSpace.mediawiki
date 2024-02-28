@@ -5,7 +5,7 @@
 # If you have an existing account, login using your email address and BaseSpace password.
 
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_login.png|width=300px|BaseSpace login dialog]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_login.png|width=300px|BaseSpace login dialog]]
 </div>
 
 = Accepting data shares =
@@ -13,7 +13,7 @@
 # Once logged in, click on the '''Dashboard''' tab (red arrow)
 # If we have transferred data to you, there will be a share/transfer request (orange arrow). Click '''Accept'''.
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_dashboard.png|700px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_dashboard.png|700px]]
 </div>
 
 = Accessing projects =
@@ -24,21 +24,21 @@
 ## If you are the owner, you can share data to anyone else with a BaseSpace account. (green arrow).
 # If you click on one of the projects, you’ll be taken to a more detailed page (purple arrow).
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_project_listing.png|900px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_project_listing.png|900px]]
 </div>
 
 = Downloading an entire project = 
 
 # When viewing the project, click on the '''Download Project''' icon on the right side of the page (red arrow).
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_project_download.png|700px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_project_download.png|700px]]
 </div>
 # If this is the first time you are downloading data from BaseSpace click on the ''Install the BaseSpace Sequence Hub Downloader'' in the '''Download Project''' dialog. 
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_project_download_popup.png|300px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_project_download_popup.png|300px]]
 </div>
 # If this is NOT the first time you are downloading data from BaseSpace OR after the ''BaseSpace Sequence Hub Downloader'' is installed, click on the '''Download''' button to start the download.
 # Once the ''BaseSpace Downloader'' has started, select the '''Directory''' on you computer that will be used for the download and click '''START DOWNLOAD'''
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Basespace_downloader.png|500px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Basespace_downloader.png|500px]]
 </div>

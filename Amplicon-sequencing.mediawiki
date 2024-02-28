@@ -21,7 +21,7 @@
 # Samples are sequenced on an Illumina MiniSeq (2x153 bases) mid-output run or an Illumina MiSeq (2x150 bases) Nano run. We then examine the distribution of reads/sample (see below) and re-pool.
 
 <div style="margin-left:50px">
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Repooling.png|800px|Repooling]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Repooling.png|800px|Repooling]]
 </div>
 
 = Sequencing = 
@@ -66,7 +66,7 @@ The following are files that are typically included in the basic processing resu
 For some projects, a synthetic spike-in will be added to the samples to out compete (possibly mask) any background DNA or act as an internal standard.   Typically the UIC Research Resources Center will utilize a synthetic spike-in in which the primer regions are derived from the 16S of a ''Rhodanobacter'' with the regions between the primers replaced with sequences derived from a Eukaryote.  When processing samples with the Synthetic Spike-In, RIC will utilize a custom annotation reference that will identify the Spike-In sequences as <code>Synthetic_Rhodanobacter_Spike-In</code>.  
 '''Be sure to remove the Spike-In sequence counts from your data before any analyses!'''
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Synthetic_Rhodanobacter_Spike-In Map.png|800px|Synthetic spike-in]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Synthetic_Rhodanobacter_Spike-In Map.png|800px|Synthetic spike-in]]
 
 = Primer design =
 

@@ -45,11 +45,11 @@ If you have any questions please contact us at [mailto:cribioinfo@uic.edu cribio
 == Tips for using Zoom ==
 
 * Raising your hand. Click on the “Raise Hand” button near the bottom of the “Participants” window. Once a panelist has responded to you please “lower your hand” by clicking on the Lower button
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Zoom_RaiseHand.png|width=400px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Zoom_RaiseHand.png|width=400px]]
 <br>
 After you have “raised your hand” be sure to open the Chat panel as a panelist will likely contact you via chat.
 * Providing Feedback. If you find that the pace of instruction is to too fast or too slow, you can use the feedback buttons on the bottom of the participants window. Use “go slower” if you think the pace is too fast and use “go faster” if you think the pace of instruction is too slow.
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Zoom_feedback.jpg|width=400px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/Zoom_feedback.jpg|width=400px]]
 
 = Desktop/Laptop Requirements =
 
@@ -226,7 +226,7 @@ Try to load each package to confirm that the installation was successful:
 #* Click “I’m not a robot”
 # Click Create My Account
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/GenePattern_Registration.png|width=500px]] 
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/GenePattern_Registration.png|width=500px]] 
 
 The GenePattern will then create your account and will open the GenePattern web application. There is not additional steps you need to take and you can close your web browser.
 
@@ -238,7 +238,7 @@ The GenePattern will then create your account and will open the GenePattern web 
 #* Enter your organization, e.g. “University of Illinois at Chicago” or “University of Chicago”
 # Click Register
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/MSigDB_Registration.png|width=500px]] 
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/MSigDB_Registration.png|width=500px]] 
 
 
 = Helpful Resources =
