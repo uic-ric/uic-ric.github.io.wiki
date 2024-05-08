@@ -84,12 +84,18 @@ These are general recommendations for sequencing depth for different types of se
 | 150
 | We recommended ~100x coverage from both Illumina and long-read sequencing (PacBio or Nanopore).
 |-
-| rowspan="2" | Metagenomics
+| rowspan="3" | Metagenomics
 | Shotgun metagenomics
 | 10-20M
 | PE
 | 150, 250 preferred
 | For short-read annotation approaches only, overlapping paired-end reads is recommended. For combined short-read annotation and de novo assembly, then larger inserts are recommended. Even longer reads are becoming possible – PacBio, Oxford Nanopore, synthetic long-read technologies.
+|-
+| Metatranscriptomics
+| 10-20M
+| PE
+| 150, 250 preferred
+| Actual sequencing depth may vary based on the amount of host sequence data and/or rate of ribosomal depletion.
 |-
 | Amplicon metagenomics
 | 10-50k
