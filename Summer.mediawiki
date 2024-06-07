@@ -2,13 +2,11 @@
 
 '''Workshop days'''
 
-# Thursday, June 15: R
-# Friday, June 16: Linux/HPC
-# Tuesday, June 20: RNA-Seq (prerequisite: R and Linux/HPC)
-# Wednesday, June 21: Next-generation sequencing (NGS) (prerequisite: Linux/HPC)
-# Thursday, June 22: Metagenomics (prerequisite: R)
-
-NOTE: Monday, June 19 is Holiday. 
+# Monday, June 24: R
+# Tuesday, June 25: Linux/HPC
+# Wednesday, June 26: RNA-Seq (prerequisite: R and Linux/HPC)
+# Thursday, June 27: Next-generation sequencing (NGS) (prerequisite: Linux/HPC)
+# Friday, June 28: Metagenomics (prerequisite: R)
 
 '''Venue: In-person and Virtual:''' 
 
