@@ -71,7 +71,7 @@ The following URLs have instructions for setting up a dual display for different
 The following are links to installation instructions for R.  We will be using v4 for the workshop. Please use the link that corresponds to the operating system on your laptop.
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
-** Note for '''Mac M1/M2/M3 users''': we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build. Use the link under **For older Intel Macs**.
+** Note for '''Mac M1/M2/M3 users''': we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build. Use the link under '''For older Intel Macs'''.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to [mailto:cribioinfo@uic.edu cribioinfo@uic.edu].
 
 If you have an older version of R installed on your laptop please update to v4.  
