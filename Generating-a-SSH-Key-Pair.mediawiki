@@ -2,8 +2,6 @@
 
 SSH/SFTP servers can utilize private/public key pairs for authentication.  With each key pair the private key should stored in a safe location and protected by a passphrase, if possible.  The public key, on the other hand, is safe to distribute and share with other individuals.  You can use our [https://uic-ric.github.io/workshop/ssh-key-check.html SSH Key Check] page to check the format of your SSH public key and generate the MD5 and SHA256 fingerprints that can be used to quickly identify public keys.
 
-
-
 = macOS or Linux =
 
 1. Open a command line window.  On macOS use the “Terminal” application (Go to "Applications", then "Utilities", and choose the "Terminal" application).
@@ -58,3 +56,24 @@ If you need to add the public key to an authorized_keys file or send to a servic
 </div>
 
 4. Click '''OK'''
+
+== Setting up Pagent to load when you login to Windows. ==
+
+Before completing these steps make sure to setup your SSH key pair and make sure the remote system, e.g. Lakeshore, is setup with your public key to allow authentication using the key pair.   It is recommend that you test using pageant that you are able to login.
+
+# Press Windows-R  (&#x229e; then "R")
+# In the Run dialog, type "shell:startup" and press Enter key<br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/shell_startup.png]]
+# In the Startup folder, create a new shortcut.  Click '''New''' then select ''Shortcut''.<br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/new_shortcut.png]]
+# In the _Create Shortcut_ dialog.  Click the '''Browse''' button to find the pageant application then click '''OK'''.   This should be in ''This PC'' &gt; <code>C:\Program Files\PuTTY\pageant.exe</code><br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/browse_pagent.png]]
+# Then click "Next", set a name for the shortcut, e.g. "load ssh keys" and click '''Finish'''
+# Open a new File Explorer window and go to your private key file, right-click on the file and select "Copy as path"
+# Go back to the ''Startup'' folder window and right-click on the shortcut that you created and select ''Properties''.
+# In the ''Target'' field, 
+## Tap the right arrow to unselect the path of pageant executable and move the cursor to the end of the line.  
+## Add a space
+## Type <code>--encrypted</code>
+## Add another space and then tap Ctrl-V to paste the copied path of your private key.
+# Click *OK*
+
+You can now test the shortcut.   If pageant is already running, right-click on the pageant icon in your taskbar tray and select ''Exit''.
+Double click on the shortcut you created. It should load pageant and you should see it running in your taskbar tray.   Open an SSH session via PuTTY.  You should see a dialog pop-up requesting you to enter your key passphrase.  After you enter your key passphrase you should login to the system.
