@@ -62,7 +62,7 @@ If you need to add the public key to an authorized_keys file or send to a servic
 Before completing these steps make sure to setup your SSH key pair and make sure the remote system, e.g. Lakeshore, is setup with your public key to allow authentication using the key pair.   It is recommend that you test using pageant that you are able to login.
 
 # Press Windows-R  (&#x229e; then "R")
-# In the Run dialog, type "shell:startup" and press Enter key<br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/shell_startup.png]]
+# In the Run dialog, type "<code>shell:startup</code>" and press Enter key<br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/shell_startup.png]]
 # In the Startup folder, create a new shortcut.  Click '''New''' then select ''Shortcut''.<br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/new_shortcut.png]]
 # In the _Create Shortcut_ dialog.  Click the '''Browse''' button to find the pageant application then click '''OK'''.   This should be in ''This PC'' &gt; <code>C:\Program Files\PuTTY\pageant.exe</code><br>[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/browse_pagent.png]]
 # Then click "Next", set a name for the shortcut, e.g. "load ssh keys" and click '''Finish'''
