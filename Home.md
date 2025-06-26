@@ -20,6 +20,8 @@
 
 [[Tutorials]]
 
+[[Linux-HPC tips and tricks]]
+
 # Study Design Recommendations
 
 [[Sequencing Depth]]
