@@ -20,7 +20,7 @@
 
 [[Tutorials]]
 
-[[Linux-HPC tips and tricks]]
+[[Tips and tricks]]
 
 # Study Design Recommendations
 
