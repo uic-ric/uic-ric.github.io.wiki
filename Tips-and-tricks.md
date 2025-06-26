@@ -1,3 +1,5 @@
+[To main Workshop wiki](https://github.com/uic-ric/uic-ric.github.io/wiki)
+
 The following are a set of "tips" and "tricks" that ight make it easier to use the various Bioinformatics resources, e.g. Linux/HPC or R.
 
 # Linux/HPC
