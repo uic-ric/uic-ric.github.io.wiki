@@ -63,13 +63,13 @@ The following examples use ANSI colors (https://gist.github.com/JBlond/2fea43a30
 
 To reference the particular color codes in the `PS1` variable, you will need to wrap the color code with `\[\033[` and `\]`.  For example, the color code for blue text is `0;34m`.  So, to start writing text in blue add `\[\033[0;34m\]` at the start of the text.  Then add `\[\033[0m\]` to clear out any color codes and go back to normal text.  If you wanted to print Lakeshore in blue text you can use "`\[\033[0;34m\]Lakeshore\[\033[0m\]`"
 
-For example, here is the previous Lakeshore prompt with the word Lakeshore in bold blue (`1;34m`) and the path displayed in teal (`0;36m`).
+For example, here is the previous Lakeshore prompt with the word Lakeshore in bold blue (`1;34m`) and the path displayed in cyan (`0;36m`).
 ```
 export PS1="\[\033[1;34m\]Lakeshore\[\033[0m\] [\u@\h \[\033[0;36m\]\W\[\033[0m\]]\$ "
 ```
 ![](https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/lakeshore_prompt_login.png)
 
-Here is the previous SLURM prompt with the background in blue (`44m`) with the word "SLURM" in bold (`1;44m`) and the rest of the text in regular weight (`0;44m`) and the path in teal (`0;36m`).
+Here is the previous SLURM prompt with the background in blue (`44m`) with the word "SLURM" in bold (`1;44m`) and the rest of the text in regular weight (`0;44m`) and the path in cyan (`0;36m`).
 
 ```
 export PS1="\[\033[1;44m\]SLURM\[\033[0;44m\] \h\[\033[0m\]:\[\033[0;36m\]\W\[\033[0m\]\$ "
