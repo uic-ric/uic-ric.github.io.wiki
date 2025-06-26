@@ -59,9 +59,9 @@ export PS1="SLURM \h:\W\$ "
 
 ### Using colors in your command prompt.
 
-The following examples use ANSI colors (https://gist.github.com/JBlond/2fea43a3049b38287e5e9cefc87b2124) codes that allow a terminal to display text with different colors.   Granted, this depend on if your computers Terminal application or SSH client supports ANSI colors.  To reference the particular color codes in the `PS1` variable, you will need to wrap the color code with `\[\033[` and `\]`.  
+The following examples use ANSI colors (https://gist.github.com/JBlond/2fea43a3049b38287e5e9cefc87b2124) codes that allow a terminal to display text with different colors.   Granted, this depend on if your computers Terminal application or SSH client supports ANSI colors.  
 
-For example, the color code for blue text is `0;34m`.  So, to start writing text in blue add `\[\033[0;34m\]` at the start of the text.  Then add `\[\033[0m\]` to clear out any color codes and go back to normal text.  If you wanted to print Lakeshore in blue text you can use "`\[\033[0;34m\]Lakeshore\[\033[0m\]`"
+To reference the particular color codes in the `PS1` variable, you will need to wrap the color code with `\[\033[` and `\]`.  For example, the color code for blue text is `0;34m`.  So, to start writing text in blue add `\[\033[0;34m\]` at the start of the text.  Then add `\[\033[0m\]` to clear out any color codes and go back to normal text.  If you wanted to print Lakeshore in blue text you can use "`\[\033[0;34m\]Lakeshore\[\033[0m\]`"
 
 For example, here is the previous Lakeshore prompt with the word Lakeshore in bold blue (`1;34m`) and the path displayed in teal (`0;36m`).
 ```
