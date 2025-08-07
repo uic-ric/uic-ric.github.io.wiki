@@ -4,9 +4,9 @@ Log in to the Data Portal at [https://data.rrc.uic.edu data.rrc.uic.edu]
 
 '''UIC Users''' Please use your netid and password.
 
-'''Non-UIC users''' You will need to log in with Illumina BaseSpace credentials tied to the ''email address the data has been shared with'' &mdash; please check which inbox you receive data invitations from. If you do not have one, you can make a BaseSpace account for free at Illumina's website: [https://login.illumina.com login.illumina.com].
+'''Non-UIC users''' You will need to log in with Illumina BaseSpace or Google credentials tied to the ''email address the data has been shared with'' &mdash; please check which inbox you receive data invitations from. If you do not have one, you can make a BaseSpace account for free at Illumina's website: [https://login.illumina.com login.illumina.com].
 
-''UIC and the RRC are not affiliated in any way with Illumina.''
+''UIC and the RRC are not affiliated in any way with Illumina or Google.''
 
 Once you login to the data portal you should see a view of recent projects and recent releases for your projects.
 
