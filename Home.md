@@ -4,6 +4,8 @@
 
 [[Providing sample information]]
 
+[[Sharing data with RIC via Globus]]
+
 ## Retrieving data/results
 
 [[Using the RRC Data Portal]]
