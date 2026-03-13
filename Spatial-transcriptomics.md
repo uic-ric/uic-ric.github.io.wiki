@@ -27,7 +27,10 @@ If **_your lab_** is providing image files for VisiumHD, please review 10X's ima
 * VisiumHD
 
 * Xenium
-  - [ ] (**REQUIRED**) Gene expression matrix in sparse format, typically named `cell_feature_matrix` folder. This folder should contain 3 files: `barcodes.tsv.gz`, `features.tsv.gz`, and `matrix.mtx.gz`.
+  - [ ] (**REQUIRED**) Gene expression matrix in sparse format, typically named `cell_feature_matrix` folder. This folder should contain 3 files:
+       - [ ] (**REQUIRED**) `barcodes.tsv.gz`.
+       - [ ] (**REQUIRED**) `features.tsv.gz`.
+       - [ ] (**REQUIRED**) `matrix.mtx.gz`.
   - [ ] (**REQUIRED**) Transcript coordinates, typically named `transcripts.parquet` or `transcripts.csv.gz`. 
   - [ ] (**REQUIRED**) Cell coordinates, typically named `cells.parquet` or `cells.csv.gz`.
   - [ ] (**REQUIRED**) Cell boundary coordinates, typically named `cell_boundaries.parquet` or `cell_boundaries.csv.gz`.
