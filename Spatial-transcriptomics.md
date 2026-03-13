@@ -2,7 +2,7 @@
 
 # Spatial transcriptomics
 
-## Basic processing
+## Providing data
 
 ### Providing data for basic processing - VisumHD
 
