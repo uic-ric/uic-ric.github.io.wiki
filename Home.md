@@ -40,6 +40,8 @@
 
 [[Enrichment analyses]] - Also know as pathway analyses
 
+[[Spatial transcriptomics]]
+
 # Workshop
 
 [Winter-Spring](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring)
