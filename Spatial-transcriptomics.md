@@ -4,7 +4,7 @@
 
 ## Basic processing
 
-### Providing data for basic processing
+### Providing data for basic processing - VisumHD
 
 Use the following checklist of files/data that should be provided if RIC is performing basic processing of the data.
 
@@ -12,13 +12,12 @@ Use the following checklist of files/data that should be provided if RIC is perf
 
 If **_your lab_** is providing image files for VisiumHD, please review 10X's image recommendations at https://www.10xgenomics.com/support/software/space-ranger/latest/analysis/inputs/image-image-recommendation before providing any images.   If the data are being provided by the UIC SGT core, RIC and SGT will coordinate these data and there is not need for you to review these recommendations.
 
-* VisiumHD
-  - [ ] (**REQUIRED**) Sequencing data (FASTQ files)
-  - [ ] (**REQUIRED**) Cytassist images.  Should be in TIFF format.
-  - [ ] (**REQUIRED**) Visium slide serial number and location.
-  - [ ] (_OPTIONAL_) Microscopic image.  Can be one of the following and should be in BigTIFF (.btf) format.
-       - Brightfield (H&E) image
-       - Fluorescence Image.  Typically dark field image.  Can be grayscale or colorized
+* [ ] (**REQUIRED**) Sequencing data (FASTQ files)
+* [ ] (**REQUIRED**) Cytassist images.  Should be in TIFF format.
+* [ ] (**REQUIRED**) Visium slide serial number and location.
+* [ ] (_OPTIONAL_) Microscopic image.  Can be one of the following and should be in BigTIFF (.btf) format.
+  - Brightfield (H&E) image
+  - Fluorescence Image.  Typically dark field image.  Can be grayscale or colorized
 
 ### Providing data for analysis
 
