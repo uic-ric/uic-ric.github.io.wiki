@@ -1,7 +1,5 @@
 [To main wiki](https://github.com/uic-ric/uic-ric.github.io/wiki)
 
-# Spatial transcriptomics
-
 ## Providing data
 
 ### Providing data for basic processing - VisumHD
