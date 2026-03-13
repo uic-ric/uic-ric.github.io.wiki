@@ -19,6 +19,23 @@ If **_your lab_** is providing image files for VisiumHD, please review 10X's ima
   - [ ] (_OPTIONAL_) Microscopic image.  Can be one of the following and should be in BigTIFF (.btf) format.
        - Brightfield (H&E) image
        - Fluorescence Image.  Typically dark field image.  Can be grayscale or colorized
+
+### Providing data for analysis
+
+**NOTE:** _If the RIC is performing basic processing, we will create and manage all of the necessary files. There is no need for you to manage which files are being shared._
+
+* VisiumHD
+
 * Xenium
+  - [ ] (**REQUIRED**) Gene expression matrix in sparse format, typically named `cell_feature_matrix` folder. This folder should contain 3 files: `barcodes.tsv.gz`, `features.tsv.gz`, and `matrix.mtx.gz`.
+  - [ ] (**REQUIRED**) Transcript coordinates, typically named `transcripts.parquet` or `transcripts.csv.gz`. 
+  - [ ] (**REQUIRED**) Cell coordinates, typically named `cells.parquet` or `cells.csv.gz`.
+  - [ ] (**REQUIRED**) Cell boundary coordinates, typically named `cell_boundaries.parquet` or `cell_boundaries.csv.gz`.
+  - [ ] Nucleus boundary coordinates, typically named `nucleus_boundaries.parquet` or `nucleus_boundaries.csv.gz`.
+  - [ ] Morphology image file, typically named `morphology.ome.tif`.
+
+_Note that the final two files are required for submission to GEO prior to publication, but may not be required for our analysis._
+
+
 
 
