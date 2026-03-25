@@ -4,7 +4,7 @@
 
 Full details on how to share data via Globus is available at https://docs.globus.org/guides/tutorials/manage-files/share-files/ 
 
-1. Follow steps 1-6 of the tutorial available at https://docs.globus.org/guides/tutorials/manage-files/share-files/.   When you get to the step of **Add Permissions - Share With** do the following.
+1. Follow steps 1-6 of the tutorial available at https://docs.globus.org/guides/tutorials/manage-files/share-files/.   When you get to the step of **Add Permissions - Share With** do the following after you have clicked the **Add Permissions - Share With** button.
 
 2. Select Share with _group_  then click **Select A Group**
 
