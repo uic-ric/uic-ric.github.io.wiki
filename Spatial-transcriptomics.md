@@ -40,7 +40,7 @@ If **_your lab_** is providing image files for VisiumHD, please review 10X's ima
   - [ ] Nucleus boundary coordinates, typically named `nucleus_boundaries.parquet` or `nucleus_boundaries.csv.gz`.
   - [ ] Morphology image file, typically named `morphology.ome.tif`.
 
-_Note that the final two files are required for submission to GEO prior to publication, but may not be required for our analysis._
+_Note that the final two files are required for submission to online repositories like Gene Expression Omnibus (GEO) prior to publication, but may not be required for our analysis._
 
 
 
