@@ -39,8 +39,7 @@ If **_your lab_** is providing image files for VisiumHD, please review 10X's ima
   - [ ] (**REQUIRED**) Cell boundary coordinates, typically named `cell_boundaries.parquet` or `cell_boundaries.csv.gz`.
   - [ ] Nucleus boundary coordinates, typically named `nucleus_boundaries.parquet` or `nucleus_boundaries.csv.gz`.
   - [ ] Morphology image file, typically named `morphology.ome.tif`.
-
-_Note that the final two files are required for submission to online repositories like Gene Expression Omnibus (GEO) prior to publication, but may not be required for our analysis. These files are the "raw data" for the Xenium platform._
+  - _Note that the final two files are required for submission to online repositories like Gene Expression Omnibus (GEO) prior to publication, but may not be required for our analysis. All together these files are the "raw data" for the Xenium platform._
 
 
 
