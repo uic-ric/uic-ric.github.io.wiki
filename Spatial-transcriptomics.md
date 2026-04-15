@@ -30,7 +30,7 @@ If **_your lab_** is providing image files for VisiumHD, please review 10X's ima
       - `molecule_info.h5`
       - `spatial` directory
 * Xenium
-  - [ ] (**REQUIRED**) Gene expression matrix in sparse format, typically named `cell_feature_matrix` folder. This folder should contain 3 files:
+  - [ ] (**REQUIRED**) Gene expression matrix in sparse format, typically in a directory named `cell_feature_matrix`. This directory should contain 3 files:
        - [ ] (**REQUIRED**) `barcodes.tsv.gz`.
        - [ ] (**REQUIRED**) `features.tsv.gz`.
        - [ ] (**REQUIRED**) `matrix.mtx.gz`.
