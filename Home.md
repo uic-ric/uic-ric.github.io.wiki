@@ -8,12 +8,6 @@
 
 ## Retrieving data/results
 
-[[Using the RRC Data Portal]]
-
-[[Downloading Data from RRC Data Portal|Using the RRC Data Portal#downloading-data]]
-* [[Copy to Box|Using the RRC Data Portal#copy-files-to-box]]
-* [[Copy to Google Drive|Using the RRC Data Portal#copy-files-to-google-drive]]
-
 [[Downloading data from BaseSpace]]
 
 ## Other help pages
