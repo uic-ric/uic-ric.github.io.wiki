@@ -34,7 +34,7 @@
 
 [[Enrichment analyses]] - Also know as pathway analyses
 
-[[Single cell '-omics']]
+[Single cell '-omics'](Single-cell-omics)
 
 [[Spatial transcriptomics]]
 
