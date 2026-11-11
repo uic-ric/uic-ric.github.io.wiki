@@ -34,6 +34,8 @@
 
 [[Enrichment analyses]] - Also know as pathway analyses
 
+[[Single cell '-omics']]
+
 [[Spatial transcriptomics]]
 
 # Workshop
